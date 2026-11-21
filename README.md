@@ -59,6 +59,10 @@ A curated collection of resources, tools, and references for design and developm
 - https://pageflows.com/ — recorded user flows
 - https://www.refactoringui.com/ — design tips (book/site)
 - https://collectui.com/
+- https://jiro.build — 1,500+ designs your agent can pull in via MCP
+- https://landdding.com — the best landing pages
+- https://60fps.design — UI animation references
+- https://motionin.design — interactive web sections
 
 ### Real Website Design Examples
 
@@ -229,6 +233,7 @@ A curated collection of resources, tools, and references for design and developm
 - https://thenounproject.com
 - https://icones.js.org — Iconify browser/search
 - https://yesicon.app — unified icon search
+- https://iconly.design — app icon inspiration
 
 ### Illustrations
 
