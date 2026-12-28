@@ -219,176 +219,244 @@ Quick navigation to every category and its sub-sections:
 
 ## 🖼️ Assets
 
+> Icons, illustrations, 3D models, SVGs, textures, backgrounds, loaders, animations, audio/SFX, and stock media.
+
 ### General Resource Collections
 
-- https://govisually.com/blog/free-design-resources/
-- https://unblast.com/
-- https://madewithlaravel.com
-- https://cartzilla.createx.studio/docs/credits.html
-- https://cartzilla-html.createx.studio/docs/credits.html
-- https://uigoodies.com/illustrations
-- https://resourceboy.com/
-- https://www.magicpattern.design/
-- https://public.work
-- https://www.whirrls.com
+- **[govisually.com](https://govisually.com/blog/free-design-resources/)** — Free design resources save UI/UX designers time and money.
+- **[unblast.com](https://unblast.com/)** — Find a mockup to present your interface or layout design instantly.
+- **[madewithlaravel.com](https://madewithlaravel.com)** — A collection of web projects made with Laravel – Websites, Components, Frameworks, Apps and more!
+- **[cartzilla.createx.studio](https://cartzilla.createx.studio/docs/credits.html)**
+- **[cartzilla-html.createx.studio](https://cartzilla-html.createx.studio/docs/credits.html)**
+- **[uigoodies.com/illustrations](https://uigoodies.com/illustrations)** — Discover curated illustration libraries, character collections and artwork for websites, apps, presentations and creative projects.
+- **[resourceboy.com](https://resourceboy.com/)** — Download free, best graphic design resource & creative assets: fonts, mockups, textures, templates, and Photoshop add-ons.
+- **[magicpattern.design](https://www.magicpattern.design/)** — Create beautiful background patterns, gradients, blobs and more with a toolbox of 30+ online design tools.
+- **[public.work](https://public.work)** — Public Work is a visual search engine for public domain content.
+- **[whirrls.com](https://www.whirrls.com)** — Unique Hand-Drawn Decorative Illustrations & visual design graphic elements for your projects.
 
 ### Avatars
 
-- https://unblast.com/free-3d-animoji-avatars/
-- https://uifaces.co/
+- **[unblast.com/free-3d-animoji-avatars](https://unblast.com/free-3d-animoji-avatars/)** — 116 Free 3D Animoji avatars presenting a wide collection of beautifully designed characters for social media, mobile apps, websites, etc.
+- **[uifaces.co](https://uifaces.co/)** — Free library of AI-generated avatars for UI design mockups and prototypes.
 
 ### Logos
 
-- http://logobook.com/
-- https://www.untitledui.com/logos
-- https://logoipsum.com/
-- https://www.footyrenders.com/
+- **[logobook.com](http://logobook.com/)** — Explore the LogoBook catalogue of logos, symbols and trademarks.
+- **[untitledui.com/logos](https://www.untitledui.com/logos)** — Need some placeholder logos for your designs?
+- **[logoipsum.com](https://logoipsum.com/)** — Logoipsum offers free, SVG placeholder logos in a variety of styles for use in design projects and mockups.
+- **[footyrenders.com](https://www.footyrenders.com/)** — Providing sports graphics designers with free football renders!
+- **[svgl.app](https://svgl.app/)** — free library of categorized SVG brand logos and icons to search, copy, or download ([IG](https://www.instagram.com/p/DYrENqmpk63/))
 
 ### Icons
 
-- https://www.streamlinehq.com
-- feathericons
-- lucideicons
-- fontawesome
-- https://iconify.design
-- heroicons
-- https://iconsax.io
-- https://unblast.com/icons
-- https://nucleoapp.com/free-icons
-- https://simpleicons.org — brand icons
-- https://3dicons.co — 3D
-- https://phosphoricons.com — flexible icon family
-- https://tabler.io/icons — 4000+ free SVG icons
-- https://remixicon.com
-- https://boxicons.com
-- https://fontawesome.com
-- https://thenounproject.com
-- https://icones.js.org — Iconify browser/search
-- https://yesicon.app — unified icon search
-- https://iconly.design — app icon inspiration
+- **[streamlinehq.com](https://www.streamlinehq.com)**
+- **[feathericons.com](https://feathericons.com/)** — Simply beautiful open-source icons
+- **[lucide.dev](https://lucide.dev/)** — Beautiful & consistent icon toolkit made by the community
+- **[fontawesome.com](https://fontawesome.com/)** — The internet's icon library and toolkit
+- **[iconify.design](https://iconify.design)** — All popular icon sets, one framework
+- **[heroicons.com](https://heroicons.com/)** — Beautiful hand-crafted SVG icons by the makers of Tailwind CSS
+- **[iconsax.io](https://iconsax.io)** — Iconsax - Iconsax is a collection of icons for designers and developers
+- **[unblast.com/icons](https://unblast.com/icons)** — Selective unique free icons for personal and professional use. Choose from a variety of styles such as monoline, colored, or pixelated.
+- **[nucleoapp.com/free-icons](https://nucleoapp.com/free-icons)** — Explore our collection of open-source SVG icons, including SVG flags, social media icons, SVG patterns and more.
+- **[simpleicons.org](https://simpleicons.org)** — brand icons
+- **[3dicons.co](https://3dicons.co)** — 3D
+- **[phosphoricons.com](https://phosphoricons.com)** — flexible icon family
+- **[tabler.io/icons](https://tabler.io/icons)** — 4000+ free SVG icons
+- **[remixicon.com](https://remixicon.com)** — Remix Icon is a set of open source neutral style system symbols elaborately crafted for designers and developers.
+- **[boxicons.com](https://boxicons.com)** — 200K+ SVG icon variations in 7 packs, 7 styles and 5 weights.
+- **[fontawesome.com](https://fontawesome.com)** — The internet's icon library + toolkit. Used by millions of designers, devs, & content creators. Open-source. Always free. Always awesome.
+- **[thenounproject.com](https://thenounproject.com)** — 🎨 Discover 10M high-quality SVG & PNG icons & stock photos for your next project. 🔍 Find the perfect icon or photo in seconds!
+- **[icones.js.org](https://icones.js.org)** — Iconify browser/search
+- **[yesicon.app](https://yesicon.app)** — unified icon search
+- **[iconly.design](https://iconly.design)** — app icon inspiration
+- **[icons.d2studio.dev](http://icons.d2studio.dev)** — open-source icon hub with 14,263 copyable SVG icons (Vadivam, Sticker, Solar, Pixelarticons) and an MCP server
 
 ### Illustrations
 
-- https://www.manypixels.co/gallery
-- https://absurd.design ✨
-- https://www.drawkit.com/#browse-now-button ✨
-- https://iradesign.io
-- https://icons8.com/illustrations ✨
-- https://popsy.co/illustrations
-- https://www.lapa.ninja/blog/free-illustrations-library-for-your-project
-- https://superdevresources.com/3d-illustrations-free
-- https://www.uistore.design/categories/illustrations
-- https://www.streamlinehq.com
-- https://sapiens.ui8.net/6m5c3w7
-- https://undraw.co/illustrations — hugely popular, recolorable
-- https://www.humaaans.com — mix-and-match people
-- https://blush.design — customizable illustrations
-- https://openpeeps.com — hand-drawn library
-- https://www.opendoodles.com — free sketchy doodles
-- https://error404.fun
-- https://www.glazestock.com
+- **[manypixels.co/gallery](https://www.manypixels.co/gallery)** — Browse and download free illustrations and clip art from the ManyPixels gallery. Free to use for personal and commercial projects.
+- **[absurd.design](https://absurd.design)** ✨ — Absurd.Design offers hand-drawn, expressive illustrations – created for brands and creators who value authenticity, imagination, and human...
+- **[drawkit.com](https://www.drawkit.com/#browse-now-button)** ✨ — Free and premium vector SVG illustrations for you to use on your next project, no attribution required!
+- **[iradesign.io](https://iradesign.io)** — Build your own amazing illustrations.
+- **[icons8.com/illustrations](https://icons8.com/illustrations)** ✨
+- **[popsy.co/illustrations](https://popsy.co/illustrations)**
+- **[lapa.ninja](https://www.lapa.ninja/blog/free-illustrations-library-for-your-project)**
+- **[superdevresources.com/3d-illustrations-free](https://superdevresources.com/3d-illustrations-free)** — 16 Free 3D Illustration Sets for Web and App Design - Super Dev Resources
+- **[uistore.design](https://www.uistore.design/categories/illustrations)** — Browse free Illustrations UI design resources for Sketch, Figma, Adobe XD, InVision Studio, Photoshop, and Illustrator.
+- **[streamlinehq.com](https://www.streamlinehq.com)**
+- **[sapiens.ui8.net/6m5c3w7](https://sapiens.ui8.net/6m5c3w7)** — Sapiens Character Builder by UI8.net
+- **[undraw.co/illustrations](https://undraw.co/illustrations)** — hugely popular, recolorable
+- **[humaaans.com](https://www.humaaans.com)** — mix-and-match people
+- **[blush.design](https://blush.design)** — customizable illustrations
+- **[openpeeps.com](https://openpeeps.com)** — hand-drawn library
+- **[opendoodles.com](https://www.opendoodles.com)** — free sketchy doodles
+- **[error404.fun](https://error404.fun)**
+- **[glazestock.com](https://www.glazestock.com)**
+- **[kitbitz.art](https://kitbitz.art)** — 2,000+ hand-drawn illustrations (manual download or Figma plugin) ([IG](https://www.instagram.com/p/DcL6sMcoQSE/))
 
 ### 3D & Isometric
 
-- https://bnbicons.com
+- **[bnbicons.com](https://bnbicons.com)** — Generate beautiful custom isometric skeuomorphic icons inspired by Airbnb
+- **[polyfork.dev](https://polyfork.dev)** — lightweight, remixable 3D models and animations (with MCP setup) for Three.js and web games
+- **[polyhaven.com](https://polyhaven.com)** — free public-domain 3D models, HDRIs, and PBR textures
+- **[sketchfab.com](https://sketchfab.com)** — marketplace and repository with thousands of downloadable 3D models
+- **[blenderkit.com](https://www.blenderkit.com)** — free and paid 3D models, materials, HDRIs, and scene assets inside Blender
+- **[quaternius.com](https://quaternius.com)** — free low-poly 3D characters, props, and environment kits for games and projects
+- **[ambientcg.com](https://ambientcg.com)** — free PBR materials, textures, and HDRIs for 3D rendering
+- **[mixamo.com](https://www.mixamo.com)** — Adobe tool for auto-rigging 3D characters and downloading ready-made animations
+- **[agora.community](https://agora.community/)** — Free character rigs and animation learning resources for 3D artists
+- Marionette — full-body character posing add-on for Blender (Rigify, Auto-Rig Pro, Mixamo compatible)
 
 ### SVGs
 
-- https://www.sinwaver.com
-- https://3dicons.co — 3D
-- https://www.durves.com
-- https://svgbox.net/iconsets — loaders, highlight markers, icons, flags
-- https://www.svgrepo.com
-- https://flectofy.flecto.io
-- https://www.worldindots.com
+- **[sinwaver.com](https://www.sinwaver.com)** — Generate perfect sine waves and export them as SVG for your designs and backgrounds.
+- **[3dicons.co](https://3dicons.co)** — 3D
+- **[durves.com](https://www.durves.com)** — A tool for creating and exporting dot patterns for graphic designers, UI/UX, and other visual professionals.
+- **[svgbox.net/iconsets](https://svgbox.net/iconsets)** — loaders, highlight markers, icons, flags
+- **[svgrepo.com](https://www.svgrepo.com)** — Search over 500,000 free SVG icons and vectors for websites, apps and Figma designs.
+- **[flectofy.flecto.io](https://flectofy.flecto.io)**
+- **[worldindots.com](https://www.worldindots.com)** — Create vector dotted maps with custom options and download them as SVG or PNG files
+- **[shapes.gallery](https://shapes.gallery)** — collection of free abstract SVG shapes for designers ([IG](https://www.instagram.com/p/DbYehOptZjm/))
+- **[ascii-magic.com](https://www.ascii-magic.com/)** — animated ASCII art library with embeddable/exportable pieces ([IG](https://www.instagram.com/p/DfO_u3SO9wo/))
 - **Doodles / Abstract Shapes:**
-    - https://svgdoodles.com
-    - https://fffuel.co/dddoodle
-    - https://www.highlights.design
-    - https://coolshap.es
-    - https://spectrums.framer.website
-    - https://shapeoholic.live
+    - **[svgdoodles.com](https://svgdoodles.com)** — Browse a curated collection of free, customizable SVG doodles and icons to use in your websites, apps, slides, and prints.
+    - **[fffuel.co/dddoodle](https://fffuel.co/dddoodle)** — A free collection of 120+ hand-drawn doodle illustrations in crisp SVG format to add human warmth and playful character to web or print...
+    - **[highlights.design](https://www.highlights.design)** — Highlights is an open-source hand-drawn illustration library created by Outdraw Design to help everyone tell their story.
+    - **[coolshap.es](https://coolshap.es)** — 100+ Abstract shapes with cool grainy gradient. Ready to use with any design dev project.
+    - **[spectrums.framer.website](https://spectrums.framer.website)** — Spectrum empowers designers with a vast collection of high-quality vector shapes.
+    - **[shapeoholic.live](https://shapeoholic.live)** — Elevate your designs with 140+ free, customizable SVG shapes. Seamlessly integrate these high-quality vectors for professional results.
 
 ### PNGs
 
-- https://pngimg.com
+- **[pngimg.com](https://pngimg.com)** — G5_4uswOTfaPBTK6TikNPHUZbaus5LYXswRqQ_T-c6Q
 
 ### Textures
 
-- https://texturelabs.org
-- https://www.transparenttextures.com
-- https://www.durves.com
+- **[texturelabs.org](https://texturelabs.org)** — Texturelabs is an online resource for free, original textures and tutorials for art and design.
+- **[transparenttextures.com](https://www.transparenttextures.com)** — Transparent Textures
+- **[durves.com](https://www.durves.com)** — A tool for creating and exporting dot patterns for graphic designers, UI/UX, and other visual professionals.
 
 ### Background Generators
 
-- https://www.csshero.org/mesher — gradient CSS generator
-- https://patternpad.com
-- https://app.haikei.app 🌟
-- https://bgjar.com
-- https://coolbackgrounds.io
-- https://meshgradient.in
-- https://codioful.com
-- https://www.svgbackgrounds.com
-- https://www.shadergradient.co
-- https://patterncraft.fun
-- https://fluidmotion.app — video
-- https://www.durves.com
-- https://www.magicpattern.design
-- https://patternico.com
-- https://patterns.helloyes.de
-- https://meshgradient.com
-- http://mazeletter.xyz
-- https://liquid.paper.design
-- https://spacetypegenerator.com
+- **[csshero.org/mesher](https://www.csshero.org/mesher)** — gradient CSS generator
+- **[patternpad.com](https://patternpad.com)** — PatternPad offers unlimited unique pattern designs that fit your style.
+- **[app.haikei.app](https://app.haikei.app)** 🌟 — A web-based design tool to generate unique SVG design assets for websites, social media, blog posts, desktop and mobile wallpapers...
+- **[bgjar.com](https://bgjar.com)** — Free svg background generator for your websites, blogs and app.
+- **[coolbackgrounds.io](https://coolbackgrounds.io)** — Explore a beautifully curated selection of cool backgrounds that you can add to blogs, websites, or as desktop and phone wallpapers.
+- **[meshgradient.in](https://meshgradient.in)** — Generate beautiful and colorful mesh gradients — Download Mesh Gradients PNG — Export mesh gradients PNG
+- **[codioful.com](https://codioful.com)** — Browse beautiful CSS backgrounds made purely from gradients, blend modes, and CSS properties.
+- **[svgbackgrounds.com](https://www.svgbackgrounds.com)**
+- **[shadergradient.co](https://www.shadergradient.co)** — Create beautiful moving gradients on Framer, Figma and React
+- **[patterncraft.fun](https://patterncraft.fun)** — Create stunning websites with our curated collection of 100+ modern CSS background patterns and gradients for your websites and apps.
+- **[fluidmotion.app](https://fluidmotion.app)** — video
+- **[durves.com](https://www.durves.com)** — A tool for creating and exporting dot patterns for graphic designers, UI/UX, and other visual professionals.
+- **[magicpattern.design](https://www.magicpattern.design)** — Create beautiful background patterns, gradients, blobs and more with a toolbox of 30+ online design tools.
+- **[patternico.com](https://patternico.com)** — create your own free seamless patterns and backgrounds online fast and easy. Try our pattern generator - it is totally free!
+- **[patterns.helloyes.de](https://patterns.helloyes.de)**
+- **[meshgradient.com](https://meshgradient.com)** — Mesh — Create beautiful mesh gradients
+- **[mazeletter.xyz](http://mazeletter.xyz)** — Build zigzagging hedges, calligraphic ribbons, art deco facades and impossible staircases with this collection of infinitely tiling pattern...
+- **[liquid.paper.design](https://liquid.paper.design)**
+- **[spacetypegenerator.com](https://spacetypegenerator.com)** — SPACE TYPE GENERATOR
+- **[getgradients.com](https://getgradients.com)** — free web-based generator for custom animated gradients, blur, and texture effects
+- **[backgrounds.supply](https://backgrounds.supply)** — free aesthetic backgrounds, gradients, AI art, and 4K video assets for websites
+- Gradient Lab — background and gradient assets (no URL shown)
+- Super Visuals — aesthetic background visuals (no URL shown)
+- **[sirolius.com](https://sirolius.com/playground/waylume/)** — free browser studio for Stripe/Linear-style animated light backgrounds with Next.js/React/HTML/video export ([IG](https://www.instagram.com/p/DfU5AFiBklH/))
 
 ### Loaders
 
-- https://cssloaders.github.io 🌟
-- https://whirl.netlify.app 🌟
-- https://uiball.com/ldrs 🌟
-- https://loading.io
-- https://www.cssportal.com/css-loader-generator
-- https://codepen.io/vank0/pen/mrRwLg
-- https://10015.io/tools/css-loader-generator
+- **[cssloaders.github.io](https://cssloaders.github.io)** 🌟 — CSS Loader is a collection of different types of loaders, spinners and their source code.
+- **[whirl.netlify.app](https://whirl.netlify.app)** 🌟 — Whirl: CSS loading animations with minimal effort!
+- **[uiball.com/ldrs](https://uiball.com/ldrs)** 🌟 — Free, open-source loading animations. Available as copy/paste HTML or drop-in web components. Compatible with every modern framework.
+- **[loading.io](https://loading.io)**
+- **[cssportal.com/css-loader-generator](https://www.cssportal.com/css-loader-generator)**
+- **[codepen.io](https://codepen.io/vank0/pen/mrRwLg)**
+- **[10015.io](https://10015.io/tools/css-loader-generator)** — Pick from hundreds of pure CSS loaders and spinners, tune the colour, size and speed, and copy the HTML and CSS straight out.
+- **[libraries.dev/orbs](https://libraries.dev/orbs)** — animated orb/agent-status loading animations for React (Native) & SwiftUI ([IG](https://www.instagram.com/p/DdSEfaAxpqq/))
+- **[dotmatrix.zzzzshawn.cloud](https://dotmatrix.zzzzshawn.cloud)** — 55+ free open-source dot matrix loaders (React, TS, Tailwind, shadcn/ui) ([IG](https://www.instagram.com/p/DbYehOptZjm/))
+- **[flicker.laurie.fyi/gallery](https://flicker.laurie.fyi/gallery)** — retro flip-dot-style pixel-grid loading spinners with SVG/React/Flutter export ([IG](https://www.instagram.com/p/DZc4Q3HlzK9/))
+- **[Paidax01/math-curve-loaders](https://github.com/Paidax01/math-curve-loaders)** — Lightweight gallery of mathematical curve-based loading animations with interactive playground and HTML export ([IG](https://www.instagram.com/p/DXMpdNBjMlf/))
 
 ### Animations
 
-- https://lottiefiles.com/animation/landing-page
-- https://phase.com
-- https://www.framer.com/motion/ — Motion for React
-- https://gsap.com — professional-grade animation
-- https://auto-animate.formkit.com — drop-in transitions
-- https://animate.style — Animate.css
-- https://www.transition.style — CSS transition snippets
-- https://rive.app — interactive animations
+- **[lottiefiles.com](https://lottiefiles.com/animation/landing-page)** — Explore free Landing Page animations at LottieFiles.
+- **[phase.com](https://phase.com)** — phase.com is available through LeaseToOwn.com on 12–60 month lease-to-own terms or a lease with an option to buy.
+- **[framer.com/motion](https://www.framer.com/motion/)** — Motion for React
+- **[gsap.com](https://gsap.com)** — professional-grade animation
+- **[auto-animate.formkit.com](https://auto-animate.formkit.com)** — drop-in transitions
+- **[animate.style](https://animate.style)** — Animate.css
+- **[transition.style](https://www.transition.style)** — CSS transition snippets
+- **[rive.app](https://rive.app)** — interactive animations
+- **[3b1b/manim](https://github.com/3b1b/manim)** — open-source Python math animation engine (behind 3Blue1Brown) with LaTeX and 4K export
+- **[friction2d/friction](https://github.com/friction2d/friction)** — open-source 2D motion graphics tool with keyframes, SVG export, and expressions (After Effects alternative)
+- **[opentoonz/opentoonz](https://github.com/opentoonz/opentoonz)** — open-source frame-by-frame 2D animation software (Studio Ghibli lineage)
+- **[freemocap/freemocap](https://github.com/freemocap/freemocap)** — open-source webcam-based 3D motion capture tool with Blender export
+- **[motion-canvas/motion-canvas](https://github.com/motion-canvas/motion-canvas)** — open-source library for building animated explainer videos in TypeScript with live preview
+- **[synfig/synfig](https://github.com/synfig/synfig)** — open-source vector 2D animation software with auto in-betweens, bones, and layers
+- **[NatronGitHub/Natron](https://github.com/NatronGitHub/Natron)** — open-source node-based VFX compositing software with rotoscoping and tracking
+- **[effekseer/Effekseer](https://github.com/effekseer/Effekseer)** — open-source 2D and 3D particle effect editor for games (Unity/Unreal support)
+- **[theatre-js/theatre](https://github.com/theatre-js/theatre)** — motion design library with visual timeline and graph editor for web animations and Three.js
+- **[pencil2d/pencil](https://github.com/pencil2d/pencil)** — lightweight open-source hand-drawn 2D animation tool with onion skinning
+- **[april-zhu.com/tinycharts](https://april-zhu.com/tinycharts)** — compact isometric explainer charts and visual diagram templates
+- **[mgulifes.com](https://mgulifes.com)** — collection of 125+ scenes/add-ons, 950+ SFX, FX presets, and live plugin demos
+- Annimate (by Good Tells) — React and Vue animation component library built on GSAP (no URL shown)
+- Kawaii, Kinetics, Animation Dictionary — text animation libraries and references (no URL shown)
+- **[animejs.com](https://animejs.com)** — fast, flexible all-in-one JavaScript animation engine ([IG](https://www.instagram.com/p/DXHHJQ6kgic/))
+- Texto (`@texto.ae` & `@aescripts`) — After Effects plugin for animating text layers by letters, words, or lines ([IG](https://www.instagram.com/p/DcJC1AwKddP/))
+
+### UI Sound Effects (SFX)
+
+- **[bencho.dev](https://bencho.dev)** — Web Audio API UI sound effects & micro-interactions
+- **[uisfx.com](https://uisfx.com)** — semantic UI sound effects system (12 sonic feels)
+- **[soundcn.xyz](https://www.soundcn.xyz)** — 700+ shadcn-style inline UI sound effects
+- **[rexa-developer/tiks](https://github.com/rexa-developer/tiks)** — procedural Web Audio UI sounds (zero audio files)
+- **[Mostafashadow1/tonely](https://github.com/Mostafashadow1/tonely)** — lightweight SSR-safe UI sound effects
+- **[remarkablemark/websfx](https://github.com/remarkablemark/websfx)** — synthesized browser UI sound effects
+
+### Audio & Game Sound Design
+
+- **[sample-kingdom.itch.io/sample-kingdom-app](https://sample-kingdom.itch.io/sample-kingdom-app)** — visual sound sample tagging and searchable SFX browser app for indie game developers
+- **[WordPress/openverse](https://github.com/WordPress/openverse)** — open-source media and CC0 sound library search engine
+- **[reaper.fm](https://www.reaper.fm)** — pro-standard, customizable DAW for sound design and game audio (free 60-day evaluation)
+- **[sonniss.com/gameaudiogdc](https://sonniss.com/gameaudiogdc)** — 200GB+ of royalty-free sound effects for games (GDC library)
+- **[vital.audio](https://vital.audio)** — free spectral warping wavetable synth plugin for creating sounds and music
 
 ### Noise / Ambient Sound (Free)
 
-- https://noises.online/
-- https://mynoise.net/
-- https://asoftmurmur.com/
-- https://www.moodil.com/
+- **[noises.online](https://noises.online/)** — Create a free ambient soundscape with nature sounds, shape each sound’s level and pitch, and place them all around you.
+- **[mynoise.net](https://mynoise.net/)** — 350+ free soundscapes, from white noise and rain to ambient music.
+- **[asoftmurmur.com](https://asoftmurmur.com/)** — Mix ambient sounds together to wash away distraction and help you focus or relax
+- **[moodil.com](https://www.moodil.com/)** — Listen to high quality sounds of the nature. Make up your favourite mixes and save them for later use.
 
 ### Stock Photos & Video (Free)
 
-- https://unsplash.com
-- https://www.pexels.com
-- https://pixabay.com
-- https://burst.shopify.com
-- https://www.reshot.com
-- https://coverr.co — free video
-- https://mixkit.co — video, music, SFX
+- **[unsplash.com](https://unsplash.com)** — Checking your browser before accessing unsplash.com
+- **[pexels.com](https://www.pexels.com)**
+- **[pixabay.com](https://pixabay.com)**
+- **[burst.shopify.com](https://burst.shopify.com)** — Browse thousands of beautiful copyright-free images.
+- **[reshot.com](https://www.reshot.com)** — Reshot retiring: Envato shutters free icons and illustrations platform.
+- **[coverr.co](https://coverr.co)** — free video
+- **[mixkit.co](https://mixkit.co)** — video, music, SFX
+
+<sub>[↑ Back to top](#table-of-contents)</sub>
 
 ---
 
 ## 🔤 Fonts & Typography
 
+> Type foundries, recommended UI typefaces, Google Fonts picks, and brutalist display fonts.
+
 ### Font Resources
 
-- https://www.fontshare.com/
-- https://fontjoy.com/
-- https://modernfontstacks.com/
-- https://www.thedesignership.com/blog/best-free-fonts-for-ui-design
+- **[fontshare.com](https://www.fontshare.com/)**
+- **[fontjoy.com](https://fontjoy.com/)** — Fontjoy helps designers choose the best font combinations. Mix and match different fonts for the perfect pairing.
+- **[modernfontstacks.com](https://modernfontstacks.com/)** — System font stack CSS organized by typeface classification for every modern OS.
+- **[thedesignership.com](https://www.thedesignership.com/blog/best-free-fonts-for-ui-design)** — UI Design Fonts don't have to be expensive to make your design stand out — some of the best ones are free. Find them here.
+- **[dafont.com](https://www.dafont.com)** — large archive of free downloadable fonts
+- **[uncut.wtf](https://uncut.wtf)** — curated directory of contemporary, free-to-use typefaces
+- **[ohnotype.co](https://ohnotype.co)** — independent type foundry with expressive display fonts
+- **[fontsinuse.com](https://fontsinuse.com)** — real-world typography archive and font usage inspiration
+- **[fontesk.com](https://fontesk.com)** — curated directory of free fonts for commercial and personal use
+- **[typefaces.today](https://typefaces.today)** — handpicked typefaces directory for creative projects ([IG](https://www.instagram.com/p/DDeM0BGzM_a/?img_index=4))
 
 ### Recommended UI Fonts
 
@@ -422,96 +490,101 @@ Quick navigation to every category and its sub-sections:
 
 ### Google Fonts
 
-- https://fonts.google.com/specimen/Farro
-- https://fonts.google.com/specimen/Signika
-- https://fonts.google.com/specimen/IBM+Plex+Sans
-- https://fonts.google.com/noto/specimen/Noto+Sans
-- https://fonts.google.com/specimen/Titillium+Web
-- https://fonts.google.com/specimen/Sora
-- https://fonts.google.com/specimen/Work+Sans
-- https://fonts.google.com/specimen/Syne
-- https://fonts.google.com/specimen/Alegreya
-- https://fonts.google.com/specimen/Eczar
-- https://fonts.google.com/specimen/Pathway+Extreme
-- https://fonts.google.com/specimen/Instrument+Sans
-- https://fonts.google.com/specimen/Unbounded
+- **[Farro](https://fonts.google.com/specimen/Farro)** — Farro is an artsy, four-weighted, display typeface that has a peculiar personality flowing through its European humanist silhouette.
+- **[Signika](https://fonts.google.com/specimen/Signika)** — Signika variable font is a sans-serif with a gentle character, developed for wayfinding, signage, and other media where clarity of...
+- **[IBM Plex Sans](https://fonts.google.com/specimen/IBM+Plex+Sans)** — IBM Plex™ is an international typeface family designed by Mike Abbink, IBM BX&D, in collaboration with Bold Monday, an independent Dutch...
+- **[Noto Sans](https://fonts.google.com/noto/specimen/Noto+Sans)** — Noto is a global font collection for writing in all modern and ancient languages.
+- **[Titillium Web](https://fonts.google.com/specimen/Titillium+Web)** — Titillium is born inside the Accademia di Belle Arti di Urbino as a didactic project Course Type design of the Master of Visual Design...
+- **[Sora](https://fonts.google.com/specimen/Sora)** — Sora, meaning sky in Japanese, is a typeface family commissioned for the Sora decentralized autonomous economy focused on empowering...
+- **[Work Sans](https://fonts.google.com/specimen/Work+Sans)** — Work Sans is a typeface family based loosely on early Grotesques, such as those by Stephenson Blake, Miller & Richard and Bauerschen...
+- **[Syne](https://fonts.google.com/specimen/Syne)** — The Syne family was originally designed in 2017 for the Art Center "Synesthésie", based in Saint-Denis — a suburb of Paris.
+- **[Alegreya](https://fonts.google.com/specimen/Alegreya)** — Alegreya was chosen as one of 53 "Fonts of the Decade" at the ATypI Letter2 competition in September 2011, and one of the top 14 text type...
+- **[Eczar](https://fonts.google.com/specimen/Eczar)** — Eczar started as a student project in 2010–11 during Vaibhav Singh’s MA studies in Typeface Design at the University of Reading.
+- **[Pathway Extreme](https://fonts.google.com/specimen/Pathway+Extreme)** — Pathway Extreme is derived from Pathway Gothic One, a narrow grotesque sans typeface, which is a very popular historic typographic style.
+- **[Instrument Sans](https://fonts.google.com/specimen/Instrument+Sans)** — Instrument Sans is a font designed for the Instrument brand.
+- **[Unbounded](https://fonts.google.com/specimen/Unbounded)** — Unbounded is possibly the first open source, freely available and on-chain funded font in the world, thanks to the Polkadot treasury.
 - https://fonts.google.com/specimen/Mona+Sans (https://github.com/github/mona-sans)
-- https://fonts.google.com/specimen/Plus+Jakarta+Sans
-- https://fonts.google.com/specimen/Asap
-- https://fonts.google.com/specimen/Gabarito
-- https://fonts.google.com/specimen/Paytone+One
-- https://fonts.google.com/specimen/Onest
-- https://fonts.google.com/specimen/Miriam+Libre
-- https://fonts.google.com/noto/specimen/Noto+Serif
-- https://fonts.google.com/specimen/PT+Serif
-- https://fonts.google.com/specimen/Readex+Pro
-- https://fonts.google.com/specimen/Karla
-- https://fonts.google.com/specimen/Epunda+Slab
-- https://fonts.google.com/specimen/Kelly+Slab
-- https://fonts.google.com/specimen/Overpass
-- https://fonts.google.com/specimen/Recursive
-- https://fonts.google.com/specimen/Advent+Pro
-- https://fonts.google.com/specimen/Kanit
-- https://fonts.google.com/specimen/Space+Grotesk
-- https://fonts.google.com/specimen/Saira
-- https://fonts.google.com/specimen/Google+Sans
-- https://fonts.google.com/specimen/Vollkorn
-- https://fonts.google.com/specimen/Archivo
-- https://fonts.google.com/specimen/Inter
-- https://fonts.google.com/specimen/DM+Sans
-- https://fonts.google.com/specimen/Figtree
-- https://fonts.google.com/specimen/Geist
-- https://fonts.google.com/specimen/Schibsted+Grotesk
-- https://fonts.google.com/specimen/Hanken+Grotesk
-- https://fonts.google.com/specimen/Fraunces
-- https://fonts.google.com/specimen/Lora
-- https://fonts.google.com/specimen/Spline+Sans
-- https://fonts.google.com/specimen/Bricolage+Grotesque
-- https://fonts.google.com/specimen/JetBrains+Mono — code
-- https://fonts.google.com/specimen/Geist+Mono — code
+- **[Plus Jakarta Sans](https://fonts.google.com/specimen/Plus+Jakarta+Sans)** — Plus Jakarta Sans is a fresh take on geometric sans serif styles, designed by Gumpita Rahayu from Tokotype.
+- **[Asap](https://fonts.google.com/specimen/Asap)** — Asap ("as soon as possible") is a contemporary sans-serif family with subtle rounded corners.
+- **[Gabarito](https://fonts.google.com/specimen/Gabarito)** — Gabarito is a light-hearted geometric sans typeface with 6 weights ranging from Regular to Black originally designed for an online learning...
+- **[Paytone One](https://fonts.google.com/specimen/Paytone+One)** — Paytone One is a sans-serif font designed for use as a display and headline font on modern websites.
+- **[Onest](https://fonts.google.com/specimen/Onest)** — From thin to extra bold, Onest is designed as a hybrid of geometric and humanistic grotesques.
+- **[Miriam Libre](https://fonts.google.com/specimen/Miriam+Libre)** — Miriam Libre is a mono-linear Hebrew and Latin sans serif font family with two weights, Regular and Bold.
+- **[Noto Serif](https://fonts.google.com/noto/specimen/Noto+Serif)** — Noto is a global font collection for writing in all modern and ancient languages.
+- **[PT Serif](https://fonts.google.com/specimen/PT+Serif)** — PT Serif™ is the second pan-Cyrillic font family developed for the project “Public Types of the Russian Federation.” The first family of...
+- **[Readex Pro](https://fonts.google.com/specimen/Readex+Pro)** — Readex Pro is the world-script expansion of the Lexend fonts.
+- **[Karla](https://fonts.google.com/specimen/Karla)** — Karla is a grotesque sans serif family which has been expanded now to a variable font with a weight axis ranging from ExtraLight to...
+- **[Epunda Slab](https://fonts.google.com/specimen/Epunda+Slab)** — Epunda Slab - Google Fonts
+- **[Kelly Slab](https://fonts.google.com/specimen/Kelly+Slab)** — Kelly Slab is a new geometric, modern-looking slab-serif font.
+- **[Overpass](https://fonts.google.com/specimen/Overpass)** — Overpass is a free, Open Source typeface designed by Delve Fonts.
+- **[Recursive](https://fonts.google.com/specimen/Recursive)** — Recursive is typographic palette for UI & code.
+- **[Advent Pro](https://fonts.google.com/specimen/Advent+Pro)** — Advent Pro is a modern font designed for web and print.
+- **[Kanit](https://fonts.google.com/specimen/Kanit)** — Kanit means mathematics in Thai, and the Kanit typeface family is a formal Loopless Thai and Sans Latin design.
+- **[Space Grotesk](https://fonts.google.com/specimen/Space+Grotesk)** — Space Grotesk is a proportional sans-serif typeface variant based on Colophon Foundry's fixed-width Space Mono family (2016).
+- **[Saira](https://fonts.google.com/specimen/Saira)** — Saira is a sans serif system. It features a huge range of weights and widths, ready for all kind of typographic challenges. This is the...
+- **[Google Sans](https://fonts.google.com/specimen/Google+Sans)** — Google Sans - Google Fonts
+- **[Vollkorn](https://fonts.google.com/specimen/Vollkorn)** — Vollkorn came into being as the first typeface design by Friedrich Althausen.
+- **[Archivo](https://fonts.google.com/specimen/Archivo)** — Archivo is a grotesque sans serif typeface family originally designed for highlights and headlines.
+- **[Inter](https://fonts.google.com/specimen/Inter)** — Inter is a variable font family carefully crafted & designed for computer screens.
+- **[DM Sans](https://fonts.google.com/specimen/DM+Sans)** — DM Sans is a low-contrast geometric sans serif design, intended for use at smaller text sizes.
+- **[Figtree](https://fonts.google.com/specimen/Figtree)** — Figtree is a clean yet friendly geometric sans serif font for usage in web and mobile apps.
+- **[Geist](https://fonts.google.com/specimen/Geist)** — Geist - Google Fonts
+- **[Schibsted Grotesk](https://fonts.google.com/specimen/Schibsted+Grotesk)** — Schibsted Grotesk is a digital-first font family crafted for user interfaces.
+- **[Hanken Grotesk](https://fonts.google.com/specimen/Hanken+Grotesk)** — Hanken Grotesk is a sans serif typeface inspired by the classic grotesques.
+- **[Fraunces](https://fonts.google.com/specimen/Fraunces)** — Fraunces is a display, "Old Style" soft-serif typeface inspired by the mannerisms of early 20th century typefaces such as Windsor...
+- **[Lora](https://fonts.google.com/specimen/Lora)** — Lora is a well-balanced contemporary serif with roots in calligraphy.
+- **[Spline Sans](https://fonts.google.com/specimen/Spline+Sans)** — Spline Sans is a grotesque sans serif typeface family, purpose-built for UI interfaces, checkout processes, and paragraphs of text.
+- **[Bricolage Grotesque](https://fonts.google.com/specimen/Bricolage+Grotesque)** — Bricolage Grotesque is a collage of lots of different things: historical sources, technical decisions and personal feelings.
+- **[JetBrains Mono](https://fonts.google.com/specimen/JetBrains+Mono)** — code
+- **[Geist Mono](https://fonts.google.com/specimen/Geist+Mono)** — code
 
 ### Brutalism Fonts
 
-- https://fonts.google.com/specimen/Bricolage+Grotesque
+- **[Bricolage Grotesque](https://fonts.google.com/specimen/Bricolage+Grotesque)** — Bricolage Grotesque is a collage of lots of different things: historical sources, technical decisions and personal feelings.
 - Lugati
-- https://fonts.google.com/specimen/Unbounded
+- **[Unbounded](https://fonts.google.com/specimen/Unbounded)** — Unbounded is possibly the first open source, freely available and on-chain funded font in the world, thanks to the Polkadot treasury.
 - Della Gothic One
 - Galgo
-- https://fonts.google.com/specimen/Calistoga
-- https://www.fontshare.com/fonts/clash-display
+- **[Calistoga](https://fonts.google.com/specimen/Calistoga)** — Calistoga is a cheerful, space saving display typeface.
+- **[fontshare.com](https://www.fontshare.com/fonts/clash-display)**
+
+<sub>[↑ Back to top](#table-of-contents)</sub>
 
 ---
 
 ## 🛠️ Developer Tools
 
+> Cheatsheets, CSS helpers, VS Code extensions, online playgrounds, and API testing tools.
+
 ### General Helpers
 
-- https://devhints.io — code cheatsheets
-- https://mem.dev — save code snippets
-- https://www.csshero.org — CSS editor
-- https://finddev.tools — find tools
-- https://www.useblackbox.io — GitHub Copilot alternative
-- https://devdocs.io — all documentation in one place
-- https://compressor.io — compress images
-- https://www.microcopy.me — Lorem Ipsum alternative
+- **[devhints.io](https://devhints.io)** — code cheatsheets
+- **[mem.dev](https://mem.dev)** — save code snippets
+- **[csshero.org](https://www.csshero.org)** — CSS editor
+- **[finddev.tools](https://finddev.tools)** — find tools
+- **[useblackbox.io](https://www.useblackbox.io)** — GitHub Copilot alternative
+- **[devdocs.io](https://devdocs.io)** — all documentation in one place
+- **[compressor.io](https://compressor.io)** — compress images
+- **[microcopy.me](https://www.microcopy.me)** — Lorem Ipsum alternative
+- **[fogleman/ln](https://github.com/fogleman/ln)** — 3D line art engine that removes hidden lines and exports vector paths (pairs with `vpype` for pen plotting)
 
 ### Cheat Sheets
 
-- https://overapi.com
-- https://www.html-code-generator.com
-- https://www.html-code-generator.com/css/snippets/loading-animation — loading CSS animation
-- https://drawsql.app/templates/koel
-- https://laravel-code.tips
+- **[overapi.com](https://overapi.com)** — OverAPI.com is a site collecting all the cheatsheets,all!
+- **[html-code-generator.com](https://www.html-code-generator.com)** — HTML Code Generator free online tools for HTML, CSS, JavaScript, jQuery, and PHP.
+- **[html-code-generator.com](https://www.html-code-generator.com/css/snippets/loading-animation)** — loading CSS animation
+- **[drawsql.app](https://drawsql.app/templates/koel)** — Koel is a self-hosted, open-source music streaming server built with Laravel and Vue.
+- **[laravel-code.tips](https://laravel-code.tips)** — Make your Laravel code cleaner, faster, and safer.
 
 ### CSS Helpers
 
-- https://flexboxlabs.netlify.app/
-- https://github.com/sindresorhus/github-markdown-css/blob/main/github-markdown-light.css — blog content styles
+- **[flexboxlabs.netlify.app](https://flexboxlabs.netlify.app/)** — A visual tool for experimenting with flexbox and CSS grid layouts.
+- **[sindresorhus/github-markdown-css](https://github.com/sindresorhus/github-markdown-css/blob/main/github-markdown-light.css)** — blog content styles
 
 ### Generators & Embeds
 
-- https://www.embedista.com — embed generator for IG, Facebook, etc.
-- https://behold.so
+- **[embedista.com](https://www.embedista.com)** — embed generator for IG, Facebook, etc.
+- **[behold.so](https://behold.so)** — Add user and hashtag Instagram galleries to your website using a flexible embedded widget or hassle-free JSON API
 
 ### VS Code Extensions
 
@@ -529,22 +602,24 @@ Quick navigation to every category and its sub-sections:
 
 ### Online Playgrounds & Sandboxes
 
-- https://codesandbox.io
-- https://stackblitz.com
-- https://codepen.io
-- https://play.tailwindcss.com
-- https://tsplay.dev — TypeScript playground
-- https://regex101.com — regex tester
-- https://jsonhero.io — explore JSON
+- **[codesandbox.io](https://codesandbox.io)** — CodeSandbox is a cloud development platform that empowers developers to code, collaborate and ship projects of any size from any device in...
+- **[stackblitz.com](https://stackblitz.com)** — StackBlitz is the collaborative browser-based IDE for web developers.
+- **[codepen.io](https://codepen.io)**
+- **[play.tailwindcss.com](https://play.tailwindcss.com)**
+- **[tsplay.dev](https://tsplay.dev)** — TypeScript playground
+- **[regex101.com](https://regex101.com)** — regex tester
+- **[jsonhero.io](https://jsonhero.io)** — explore JSON
 
 ### APIs, Mock Data & Testing
 
-- https://jsonplaceholder.typicode.com — fake REST API
-- https://mockaroo.com — realistic test data
-- https://github.com/typicode/json-server — instant REST API
-- https://hoppscotch.io — API client (Postman alternative)
-- https://httpie.io
-- https://www.postman.com
+- **[jsonplaceholder.typicode.com](https://jsonplaceholder.typicode.com)** — fake REST API
+- **[mockaroo.com](https://mockaroo.com)** — realistic test data
+- **[typicode/json-server](https://github.com/typicode/json-server)** — instant REST API
+- **[hoppscotch.io](https://hoppscotch.io)** — API client (Postman alternative)
+- **[httpie.io](https://httpie.io)** — Making APIs simple and intuitive for those building the tools of our time.
+- **[postman.com](https://www.postman.com)** — Move from development to production faster, with higher accuracy and fewer tokens. Context, simulation, and verification for every agent.
+
+<sub>[↑ Back to top](#table-of-contents)</sub>
 
 ---
 
