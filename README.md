@@ -625,160 +625,262 @@ Quick navigation to every category and its sub-sections:
 
 ## ⚛️ Frontend Libraries
 
+> UI component libraries, the React ecosystem (broken down by category), TailwindCSS plugins, and AlpineJS.
+
 ### UI Component Libraries
 
-- https://react-spectrum.adobe.com/react-aria 🌟
-- https://atlassian.design/components/select/examples
-- https://intentui.com 🌟
-- https://ui.aceternity.com
-- https://ui.shadcn.com
-- https://nextui.org
-- https://mui.com
-- https://headlessui.com
-- https://mantine.dev
-- https://www.radix-ui.com
-- https://chakra-ui.com
-- https://ant.design
-- https://react-bootstrap.netlify.app
-- https://primereact.org
-- https://react.semantic-ui.com
-- https://v2.grommet.io
-- https://onsen.io/v2/guide/react
-- https://tailwindui.com
-- https://blueprintjs.com
-- https://rsuitejs.com
-- https://marmelab.com/react-admin
-- https://chr15m.github.io/DoodleCSS
-- https://originui.com/table
-- https://www.heroui.com
-- https://ui.shadcn.com — the most popular; copy-paste components
-- https://magicui.design — animated components for shadcn/Tailwind
-- https://www.cult-ui.com
-- https://motion-primitives.com
-- https://animata.design
-- https://park-ui.com
-- https://tailark.com
-- https://www.hyperui.dev — free Tailwind components
-- https://flowbite.com
-- https://daisyui.com — Tailwind component classes
-- https://preline.co
+- **[react-spectrum.adobe.com/react-aria](https://react-spectrum.adobe.com/react-aria)** 🌟
+- **[atlassian.design](https://atlassian.design/components/select/examples)** — Select allows users to make a single selection or multiple selections from a list of options.
+- **[intentui.com](https://intentui.com)** 🌟 — Copy and paste accessible React components built on React Aria and Tailwind CSS. 87+ production-ready components for Next.js and Laravel.
+- **[ui.aceternity.com](https://ui.aceternity.com)** — Aceternity UI is a React component library with 200+ copy-paste components, blocks, and landing page templates built with Tailwind CSS and...
+- **[ui.shadcn.com](https://ui.shadcn.com)** — Composable, accessible components with thoughtful defaults.
+- **[nextui.org](https://nextui.org)** — Open-source components for React and React Native, premium templates, and agents that work inside your product.
+- **[mui.com](https://mui.com)** — MUI provides a simple, customizable, and accessible library of React components.
+- **[headlessui.com](https://headlessui.com)** — Completely unstyled, fully accessible UI components, designed to integrate beautifully with Tailwind CSS.
+- **[mantine.dev](https://mantine.dev)** — A fully featured React components library with 120+ customizable components, hooks, and utilities. Build accessible web applications faster.
+- **[radix-ui.com](https://www.radix-ui.com)** — Components, icons, and colors for building high‑quality, accessible UI. Free and open-source.
+- **[chakra-ui.com](https://chakra-ui.com)** — Simple, Modular & Accessible UI Components for your React Applications
+- **[ant.design](https://ant.design)** — An enterprise-class UI design language and React UI library with a set of high-quality React components, one of best React UI library for...
+- **[react-bootstrap.netlify.app](https://react-bootstrap.netlify.app)** — The most popular front-end framework, rebuilt for React
+- **[primereact.org](https://primereact.org)** — The ultimate collection of design-agnostic, flexible and accessible React UI Components.
+- **[react.semantic-ui.com](https://react.semantic-ui.com)** — Introduction - Semantic UI React
+- **[v2.grommet.io](https://v2.grommet.io)** — Grommet documentation
+- **[onsen.io](https://onsen.io/v2/guide/react)** — Learn how to use React with Onsen UI.
+- **[tailwindui.com](https://tailwindui.com)** — Beautiful UI components and templates by the creators of Tailwind CSS.
+- **[blueprintjs.com](https://blueprintjs.com)** — A React-based UI toolkit for the web
+- **[rsuitejs.com](https://rsuitejs.com)** — React Suite is a comprehensive suite of React components for building enterprise applications.
+- **[marmelab.com/react-admin](https://marmelab.com/react-admin)** — A frontend Framework for building B2B applications running in the browser on top of REST/GraphQL APIs, using ES6, React and Material Design
+- **[chr15m.github.io/DoodleCSS](https://chr15m.github.io/DoodleCSS)**
+- **[originui.com/table](https://originui.com/table)** — Accessible React components we use to build Cal.com, powered by Base UI and styled with Tailwind CSS.
+- **[heroui.com](https://www.heroui.com)** — Open-source components for React and React Native, premium templates, and agents that work inside your product.
+- **[ui.shadcn.com](https://ui.shadcn.com)** — the most popular; copy-paste components
+- **[magicui.design](https://magicui.design)** — animated components for shadcn/Tailwind
+- **[cult-ui.com](https://www.cult-ui.com)** — Open-source Shadcn UI components, animated blocks, and full templates you can copy-paste into any TypeScript/Next.js project.
+- **[motion-primitives.com](https://motion-primitives.com)** — Motion-Primitives is an open-source UI kit to make beautiful, animated interfaces, faster. Built for React, Next.js, and Tailwind CSS.
+- **[animata.design](https://animata.design)** — Ship stunning UI faster with Ship stunning UI faster with ready-made React components..
+- **[park-ui.com](https://park-ui.com)**
+- **[tailark.com](https://tailark.com)** — Tailark is a Shadcn UI registry of marketing blocks, pages, and illustrations for building beautiful marketing websites.
+- **[hyperui.dev](https://www.hyperui.dev)** — free Tailwind components
+- **[flowbite.com](https://flowbite.com)**
+- **[daisyui.com](https://daisyui.com)** — Tailwind component classes
+- **[preline.co](https://preline.co)** — Build faster with Preline UI, a free and open-source Tailwind CSS UI component library with Pro blocks, templates, plugins, framework...
 - https://nextui.org → https://www.heroui.com (renamed)
-- https://basecoatui.com
+- **[basecoatui.com](https://basecoatui.com)** — A component library built with Tailwind CSS that works with any web stack.
+- **[easyui.site](https://easyui.site)** — 132 animated UI components crafted with spring physics and copy-paste ownership
+- **[paceui.com](https://paceui.com)** — animated React blocks, components, and templates for Next.js and TanStack Start (Motion + shadcn)
+- **[21st.dev](https://21st.dev)** — curated registry of React/UI components for web design
+- **[originkit.com](https://originkit.com/)** — Ready-made brand and design kit
+- **[spell.sh](https://spell.sh/)** — Beautiful UI components designed for modern React and Tailwind CSS
 
 ### React
 
-- https://reactbits.dev
-- https://react-spectrum.adobe.com/react-aria 🌟
-- https://intentui.com 🌟
-- https://www.framer.com/motion/ — Motion (animation standard)
-- https://tanstack.com — Query, Router, Table, Form, Start
-- https://ui.shadcn.com
-- **Hooks:** React Use, React Haiku, Rooks, usehooks-ts
-- **Utilities:** React Table, React Draggable, React Helmet
-- **Icons:** React Icons, @heroicons/react, lucide-react
-- **State & Data Fetching:** TanStack Query, Axios, Redux Toolkit, Zustand, Jotai
-- **Animations:** Framer Motion (Motion), React Spring, GSAP, Auto-Animate
-- **Forms:** React Hook Form, Zod, TanStack Form
-- **TailwindCSS Stack:** @headlessui/react, tailwindcss, lucide-react
-- **UI:** shadcn/ui, Radix UI, Chakra UI, Material UI
+- **[reactbits.dev](https://reactbits.dev)** — Free, open source React components for animated text, backgrounds, interactive cards and micro interactions.
+- **[react-spectrum.adobe.com/react-aria](https://react-spectrum.adobe.com/react-aria)** 🌟
+- **[intentui.com](https://intentui.com)** 🌟 — Copy and paste accessible React components built on React Aria and Tailwind CSS. 87+ production-ready components for Next.js and Laravel.
+- **[tanstack.com](https://tanstack.com)** — Query, Router, Table, Form, Start
+- **[ui.shadcn.com](https://ui.shadcn.com)** — Composable, accessible components with thoughtful defaults.
+
+#### Hooks
+
+- **[streamich/react-use](https://github.com/streamich/react-use)** — Collection of essential React Hooks
+- **[reacthaiku.dev](https://www.reacthaiku.dev/)** — A minimal React Hooks library that saves you time and lines of code
+- **[rooks.vercel.app](https://rooks.vercel.app/)** — Focused, typed React hooks for state, browser APIs, events, timing, and more
+- **[usehooks-ts.com](https://usehooks-ts.com/)** — Ready-to-use React hook library written in TypeScript
+
+#### Utilities
+
+- **[tanstack.com/table](https://tanstack.com/table)** — Build tables and data grids with feature-level tree shaking and reactive state
+- **[react-grid-layout/react-draggable](https://github.com/react-grid-layout/react-draggable)** — React draggable component
+- **[nfl/react-helmet](https://github.com/nfl/react-helmet)** — A document head manager for React
+
+#### Icons
+
+- **[react-icons.github.io/react-icons](https://react-icons.github.io/react-icons/)** — Include popular icons in your React projects easily
+- **[heroicons.com](https://heroicons.com/)** — Beautiful hand-crafted SVG icons by the makers of Tailwind CSS (`@heroicons/react`)
+- **[lucide.dev](https://lucide.dev/)** — Beautiful & consistent icon toolkit made by the community (`lucide-react`)
+
+#### State & Data Fetching
+
+- **[tanstack.com/query](https://tanstack.com/query)** — Powerful asynchronous state management, server-state utilities, and data fetching
+- **[axios-http.com](https://axios-http.com/)** — Promise-based HTTP client for the browser and Node.js
+- **[redux-toolkit.js.org](https://redux-toolkit.js.org/)** — Official, opinionated, batteries-included toolset for efficient Redux development
+- **[zustand.docs.pmnd.rs](https://zustand.docs.pmnd.rs/)** — Small, fast, and scalable state management library for React
+- **[jotai.org](https://jotai.org/)** — Primitive and flexible atomic state management for React
+
+#### Animations
+
+- **[motion.dev](https://motion.dev/)** — Fast, production-grade animation library for React, JS, and Vue (prev. Framer Motion)
+- **[react-spring.dev](https://www.react-spring.dev/)** — Spring-physics based UI animation library
+- **[gsap.com](https://gsap.com/)** — Robust JavaScript animation library for modern web experiences
+- **[auto-animate.formkit.com](https://auto-animate.formkit.com/)** — Zero-config, drop-in animation utility for smooth transitions
+
+#### Forms
+
+- **[react-hook-form.com](https://react-hook-form.com/)** — Performant, lightweight React form library with easy validation
+- **[zod.dev](https://zod.dev/)** — TypeScript-first schema validation library with static type inference
+- **[tanstack.com/form](https://tanstack.com/form)** — Headless, performant, and type-safe form state management
+
+#### TailwindCSS Stack
+
+- **[headlessui.com](https://headlessui.com/)** — Unstyled, fully accessible UI components designed to integrate with Tailwind CSS (`@headlessui/react`)
+- **[tailwindcss.com](https://tailwindcss.com/)** — Utility-first CSS framework for rapidly building modern websites
+- **[lucide.dev](https://lucide.dev/)** — Icon toolkit for React & web (`lucide-react`)
+
+#### UI Libraries
+
+- **[ui.shadcn.com](https://ui.shadcn.com/)** — Composable, accessible copy-paste components
+- **[radix-ui.com](https://www.radix-ui.com/)** — Low-level UI primitives, icons, and colors for accessible design systems
+- **[chakra-ui.com](https://chakra-ui.com/)** — Simple, modular & accessible UI components for React
+- **[mui.com](https://mui.com/)** — Customizable and accessible React component library (Material UI)
 
 ### TailwindCSS & Plugins
 
-- https://tailwindcss.com/docs/typography-plugin
-- https://github.com/jamiebuilds/tailwindcss-animate
-- https://github.com/tailwindlabs/tailwindcss-forms
+- **[tailwindcss.com](https://tailwindcss.com/docs/typography-plugin)** — Beautiful typographic defaults for HTML you don't control. - tailwindlabs/tailwindcss-typography
+- **[jamiebuilds/tailwindcss-animate](https://github.com/jamiebuilds/tailwindcss-animate)** — A Tailwind CSS plugin for creating beautiful animations - jamiebuilds/tailwindcss-animate
+- **[tailwindlabs/tailwindcss-forms](https://github.com/tailwindlabs/tailwindcss-forms)** — A plugin that provides a basic reset for form styles that makes form elements easy to override with utilities.
 
 ### AlpineJS
 
-- https://devdojo.com/pines/docs/introduction
+- **[devdojo.com](https://devdojo.com/pines/docs/introduction)** — Pines is a library of animations, sliders, tooltips, accordions, modals, and more!
 
 ### Page Builders
 
-- https://prismic.io
+- **[prismic.io](https://prismic.io)** — Prismic is the agentic web platform for marketing teams.
+
+<sub>[↑ Back to top](#table-of-contents)</sub>
 
 ---
 
 ## 🧩 JavaScript Libraries
 
+> Focused libraries for toasts, tooltips, scrolling, sliders, lightboxes, tables, forms, charts, and editors.
+
 ### Toasts, Notifications & Alerts
 
-- https://react-hot-toast.com/
-- https://sonner.emilkowal.ski/
-- https://fkhadra.github.io/react-toastify/introduction/
-- https://notifyjs.jpillora.com/
-- https://alertifyjs.com/
-- https://ireade.github.io/Toast.js/
-- https://kamranahmed.info/toast
-- https://ned.im/noty — BEST
-- https://izitoast.marcelodolza.com/ — BEST
-- https://bootboxjs.com/ — Bootstrap modal
+- **[react-hot-toast.com](https://react-hot-toast.com/)** — Add beautiful notifications to your React app with react-hot-toast. Lightweight. Smoking hot by default.
+- **[sonner.emilkowal.ski](https://sonner.emilkowal.ski/)** — An opinionated toast component for React.
+- **[fkhadra/react-toastify](https://fkhadra.github.io/react-toastify/introduction/)** — Financial Contributors on Open Collective
+- **[notifyjs.jpillora.com](https://notifyjs.jpillora.com/)** — Notify.js - A simple, versatile notification library
+- **[alertifyjs.com](https://alertifyjs.com/)** — AlertifyJS is a javascript framework for developing pretty browser dialogs and notifications.
+- **[ireade.github.io/Toast.js](https://ireade.github.io/Toast.js/)** — Toast.js
+- **[kamranahmed.info/toast](https://kamranahmed.info/toast)** — jQuery Toast Plugin
+- **[ned.im/noty](https://ned.im/noty)** — BEST
+- **[izitoast.marcelodolza.com](https://izitoast.marcelodolza.com/)** — BEST
+- **[bootboxjs.com](https://bootboxjs.com/)** — Bootstrap modal
 
 ### Tooltips
 
-- Tippy.js
-- Popover
+- **[atomiks.github.io/tippyjs](https://atomiks.github.io/tippyjs/)** — Complete tooltip, popover, dropdown, and menu solution for the web
+- **[floating-ui.com](https://floating-ui.com/)** — JavaScript library to position floating elements (tooltips, popovers, dropdowns)
 
 ### Smooth Scrolling
 
-- https://github.com/studio-freight/lenis — best
+- **[studio-freight/lenis](https://github.com/studio-freight/lenis)** — best
 
 ### Sliders / Carousels
 
-- https://splidejs.com/
-- https://ganlanyuan.github.io/tiny-slider/demo/
-- Swiper
-- Splide
-- Owl (jQuery)
+- **[splidejs.com](https://splidejs.com/)** — Lightweight, flexible and accessible slider/carousel written in TypeScript
+- **[ganlanyuan/tiny-slider](https://ganlanyuan.github.io/tiny-slider/demo/)** — Tiny slider
+- **[swiperjs.com](https://swiperjs.com/)** — Free mobile touch slider with hardware accelerated transitions
+- **[owlcarousel2.github.io/OwlCarousel2](https://owlcarousel2.github.io/OwlCarousel2/)** — Touch enabled jQuery plugin for responsive carousel sliders
 
 ### Lightboxes
 
-- https://fancyapps.com
-- https://fslightbox.com
+- **[fancyapps.com](https://fancyapps.com)** — Robust JavaScript UI Component Library
+- **[fslightbox.com](https://fslightbox.com)** — A front-end plug-in for displaying images, videos, or, through custom sources, anything you want in a clean overlying box.
 
 ### Date Pickers
 
-- https://react-tailwindcss-datepicker.vercel.app
-- https://reactdatepicker.com
+- **[react-tailwindcss-datepicker.vercel.app](https://react-tailwindcss-datepicker.vercel.app)**
+- **[reactdatepicker.com](https://reactdatepicker.com)** — A simple and reusable datepicker component for React.
 
 ### Data Tables
 
-- https://tanstack.com/table
-- https://www.ag-grid.com/react-data-grid
+- **[tanstack.com/table](https://tanstack.com/table)** — Build tables and data grids with feature-level tree shaking, reactive state, fast row models, and complete control over markup and styles.
+- **[ag-grid.com/react-data-grid](https://www.ag-grid.com/react-data-grid)** — Build fast React data grids with AG Grid.
 
 ### Select
 
-- https://react-select.com/home
+- **[react-select.com/home](https://react-select.com/home)** — A flexible and beautiful Select Input control for ReactJS with multiselect, autocomplete and ajax support.
 
 ### File Upload
 
-- FilePond
-- Dropzone
-- upload-js
-- @uppy
+- **[pqina.nl/filepond](https://pqina.nl/filepond/)** — JavaScript file upload library with image previews and optimization
+- **[dropzone.dev](https://www.dropzone.dev/)** — Open-source drag-and-drop file upload library
+- **[bytescale.com](https://www.bytescale.com/)** — File storage, media processing APIs, and upload widgets (`upload-js`)
+- **[uppy.io](https://uppy.io/)** — Open-source JavaScript file uploader with resumable uploads (`@uppy`)
 - More: https://cssauthor.com/javascript-file-upload-library-plugins/
 
 ### Charts
 
-- https://www.ag-grid.com/charts
-- https://ui.shadcn.com/charts
-- https://www.chartjs.org
+- **[ag-grid.com/charts](https://www.ag-grid.com/charts)** — Create beautiful, high-performance JavaScript Charts quickly with AG Charts.
+- **[ui.shadcn.com/charts](https://ui.shadcn.com/charts)** — A collection of ready-to-use chart components built with Recharts. From basic charts to rich data displays, copy and paste into your apps.
+- **[chartjs.org](https://www.chartjs.org)** — Simple yet flexible JavaScript charting library for the modern web
 
 ### WYSIWYG Editors
 
-- https://tiptap.dev
-- https://lexical.dev
-- https://www.slatejs.org/examples/richtext
-- https://platejs.org
-- https://ckeditor.com
-- https://quilljs.com
-- https://editorjs.io/ — block editor
-- https://trix-editor.org
-- https://summernote.org
-- https://github.com/JefMari/awesome-wysiwyg-editors — more
+- **[tiptap.dev](https://tiptap.dev)** — Open source rich text editor with collaboration, Word conversion, comments, and AI.
+- **[lexical.dev](https://lexical.dev)** — Lexical
+- **[slatejs.org](https://www.slatejs.org/examples/richtext)** — Slate is a completely customizable framework for building rich text editors. Learn how to build powerful editors with React and TypeScript.
+- **[platejs.org](https://platejs.org)** — A set of beautifully-designed, customizable plugins and components to help you build your rich-text editor. Open Source.
+- **[ckeditor.com](https://ckeditor.com)** — Rock-solid, Free WYSIWYG Editor with Collaborative Editing, 200+ features, Full Documentation and Support. Trusted by 20k+ companies.
+- **[quilljs.com](https://quilljs.com)** — Quill is a free, open source WYSIWYG editor built for the modern web.
+- **[editorjs.io](https://editorjs.io/)** — block editor
+- **[trix-editor.org](https://trix-editor.org)** — Compose beautifully formatted text in your web application.
+- **[summernote.org](https://summernote.org)** — Super Simple WYSIWYG Editor on Bootstrap. Summernote is a JavaScript library that helps you create WYSIWYG editors online.
+- **[JefMari/awesome-wysiwyg-editors](https://github.com/JefMari/awesome-wysiwyg-editors)** — more
+
+### Video & Audio Players
+
+#### Video Players
+
+- **[Video.js](https://videojs.com/)** — Most popular open-source HTML5 web video player with huge plugin ecosystem, themes, and HLS/DASH support.
+- **[Vidstack](https://vidstack.io/)** — Modern, accessible, customizable UI & headless player library (successor to Vime.js) for React, Web Components, and vanilla JS.
+- **[Plyr](https://plyr.io/)** — Simple, lightweight, accessible, and customizable HTML5, YouTube, and Vimeo media player.
+- **[Vime](https://vimejs.com/)** — Composable, customizable media player built on Web Components (note: evolved into Vidstack).
+- **[Media Chrome](https://www.media-chrome.org/)** — Fully customizable media player UI built with Web Components by Mux.
+- **[Mux Player](https://www.mux.com/player)** — Drop-in responsive video player web component & React component powered by Media Chrome and Mux.
+- **[ReactPlayer](https://github.com/cookpete/react-player)** — React component for playing URLs from YouTube, Vimeo, Twitch, SoundCloud, HLS, DASH, and local files.
+- **[Artplayer](https://artplayer.org/)** — Modern, feature-rich HTML5 video player with plugins, danmaku/comments, subtitles, and quality switching.
+- **[DPlayer](https://dplayer.diygod.dev/)** — Cute HTML5 danmaku video player supporting HLS, FLV, DASH, WebTorrent, and subtitles.
+- **[XGPlayer](https://h5player.bytedance.com/en/)** — Extensible HTML5 video player developed by ByteDance supporting MP4, HLS, FLV, and DASH.
+- **[Clappr](https://github.com/clappr/clappr)** — Extensible media player for the web supporting plugins, HLS, and DASH playback.
+- **[OpenPlayerJS](https://www.openplayerjs.com/)** — Lightweight, accessible HTML5 video/audio player with VAST/VPAID ads and HLS/DASH support.
+- **[Fluid Player](https://www.fluidplayer.com/)** — Free, open-source HTML5 video player with built-in VAST video ad support.
+- **[JW Player](https://www.jwplayer.com/)** — Commercial enterprise web video player and streaming platform with analytics and monetization.
+- **[Bitmovin Player](https://bitmovin.com/video-player/)** — Commercial low-latency adaptive streaming player supporting HLS, DASH, DRM, and 360° video.
+
+#### Streaming Engines (HLS / DASH / FLV)
+
+- **[hls.js](https://github.com/video-dev/hls.js)** — JavaScript library implementing an HTTP Live Streaming (HLS) client using Media Source Extensions.
+- **[dash.js](https://github.com/Dash-Industry-Forum/dash.js)** — Reference client implementation for MPEG-DASH adaptive bitrate video streaming in browsers.
+- **[Shaka Player](https://github.com/shaka-project/shaka-player)** — Google's open-source JS library for adaptive media (DASH, HLS, DRM) without plugins.
+- **[mpegts.js](https://github.com/xqq/mpegts.js)** — HTML5 FLV / MPEG2-TS low-latency live streaming player (modern successor to `flv.js`).
+- **[flv.js](https://github.com/bilibili/flv.js)** — HTML5 Flash Video (FLV) player written in pure JavaScript (by Bilibili).
+
+#### Audio & Waveform Libraries
+
+- **[Wavesurfer.js](https://wavesurfer.xyz/)** — Interactive, navigable audio waveform visualization and player built with Web Audio API and Canvas.
+- **[Howler.js](https://howlerjs.com/)** — Reliable cross-browser audio library with Web Audio API, sprites, spatial audio, and HTML5 fallback.
+- **[Tone.js](https://tonejs.github.io/)** — Web Audio framework for creating interactive music, synths, effects, and scheduling in the browser.
+- **[AmplitudeJS](https://521dimensions.com/open-source/amplitudejs)** — Dependency-free HTML5 audio player library allowing full custom UI design.
+- **[APlayer](https://aplayer.js.org/)** — Clean, lightweight HTML5 music player with playlists and synced lyrics (LRC) support.
+- **[Shikwasa](https://shikwasa.js.org/)** — Minimal, modern podcast-oriented HTML5 audio player with chapters and playback speed controls.
+- **[react-h5-audio-player](https://github.com/lhz516/react-h5-audio-player)** — Customizable HTML5 audio player component for React with keyboard shortcuts and MSE support.
+- **[Meyda](https://meyda.js.org/)** — Audio feature extraction library for real-time frequency, loudness, and visualization analysis.
+
+#### Video Creation & Browser Processing
+
+- **[Remotion](https://www.remotion.dev/)** — Build programmatic videos and motion graphics using React, CSS, and TypeScript.
+- **[ffmpeg.wasm](https://ffmpegwasm.netlify.app/)** — FFmpeg compiled to WebAssembly for client-side video/audio transcoding, trimming, and conversion in the browser.
+- **[Mediabunny](https://github.com/Vanilagy/mediabunny)** — Pure TypeScript media toolkit for reading, writing, and converting video/audio files in the browser.
+- **[Motion Canvas](https://motioncanvas.io/)** — Programmatic animated explainer video tool powered by TypeScript and live browser preview.
 
 ### Misc
 
-- https://github.com/elbywan/wretch
+- **[elbywan/wretch](https://github.com/elbywan/wretch)** — A tiny wrapper built around fetch with an intuitive syntax. :candy: - elbywan/wretch
+
+<sub>[↑ Back to top](#table-of-contents)</sub>
 
 ---
 
