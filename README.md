@@ -886,44 +886,227 @@ Quick navigation to every category and its sub-sections:
 
 ## 🗄️ Backend & CMS
 
+> Headless CMS platforms, BaaS/databases, deployment hosts, analytics, and self-hosted open-source apps.
+
 ### Headless CMS
 
-- [Payload CMS](https://payloadcms.com/)
-- [HyGraph CMS](https://hygraph.com/)
-- Sanity
-- Strapi
-- Directus
-- Keystatic
-- Contentful
+- **[Payload CMS](https://payloadcms.com/)**
+- **[HyGraph CMS](https://hygraph.com/)**
+- **[sanity.io](https://www.sanity.io/)** — Composable content platform and headless CMS
+- **[strapi.io](https://strapi.io/)** — Open-source JavaScript/TypeScript headless CMS
+- **[directus.io](https://directus.io/)** — Collaborative backend and self-hostable headless CMS over any database
+- **[keystatic.com](https://keystatic.com/)** — Code-based content management tool by Thinkmill Labs
+- **[contentful.com](https://www.contentful.com/)** — Composable headless CMS platform
 
 ### Backend-as-a-Service / Databases
 
-- https://supabase.com — open-source Firebase alternative
-- https://firebase.google.com
-- https://www.prisma.io — TypeScript ORM
-- https://neon.tech — serverless Postgres
-- https://planetscale.com — serverless MySQL
-- https://turso.tech — edge SQLite
-- https://orm.drizzle.team — lightweight TypeScript ORM
-- https://pocketbase.io — single-file backend
-- https://appwrite.io
-- https://upstash.com — serverless Redis/Kafka
+- **[supabase.com](https://supabase.com)** — open-source Firebase alternative
+- **[firebase.google.com](https://firebase.google.com)** — Discover Firebase, Google’s mobile and web app development platform that helps developers build apps and games that users will love.
+- **[prisma.io](https://www.prisma.io)** — TypeScript ORM
+- **[neon.tech](https://neon.tech)** — serverless Postgres
+- **[planetscale.com](https://planetscale.com)** — serverless MySQL
+- **[turso.tech](https://turso.tech)** — edge SQLite
+- **[orm.drizzle.team](https://orm.drizzle.team)** — lightweight TypeScript ORM
+- **[pocketbase.io](https://pocketbase.io)** — single-file backend
+- **[appwrite.io](https://appwrite.io)** — Appwrite is an open-source developer platform with Auth, Databases, Storage, Functions, Messaging, and Sites.
+- **[upstash.com](https://upstash.com)** — serverless Redis/Kafka
 
 ### Deployment & Hosting
 
-- https://vercel.com
-- https://www.netlify.com
-- https://render.com
-- https://railway.app
-- https://fly.io
-- https://pages.cloudflare.com
+- **[vercel.com](https://vercel.com)** — The autonomous stack for every app and agent.
+- **[netlify.com](https://www.netlify.com)** — Start with a prompt, agent, or code. Netlify gives you everything you need to create, share, and run your app at any scale.
+- **[render.com](https://render.com)** — Deploy and scale any app or agent from your first user to your billionth. Build faster on intuitive cloud infrastructure for the modern web.
+- **[railway.app](https://railway.app)** — Railway is a full-stack cloud for deploying web apps, servers, databases, and more with automatic scaling, monitoring, and security.
+- **[fly.io](https://fly.io)** — Deploy apps, agents, and databases on hardware-isolated VMs. Pay only for the seconds they run. Sign up free.
+- **[pages.cloudflare.com](https://pages.cloudflare.com)** — Build, deploy, and deliver full-stack applications quickly with Cloudflare Pages. A serverless platform for frontend developers.
 
 ### Analytics
 
-- https://splitbee.io/
-- https://plausible.io — privacy-friendly
-- https://umami.is — open-source
-- https://posthog.com — product analytics
+- **[splitbee.io](https://splitbee.io/)** — Splitbee has been sunset. Thank you for being part of our journey. We've joined Vercel to continue building amazing analytics tools.
+- **[plausible.io](https://plausible.io)** — privacy-friendly
+- **[umami.is](https://umami.is)** — open-source
+- **[posthog.com](https://posthog.com)** — product analytics
+
+### Self-Hosted & Open-Source Apps
+
+- **[kan.bn](https://kan.bn)** — open-source, self-hostable Kanban board alternative to Trello ([IG](https://www.instagram.com/p/Dc5tqJxkmNz/?img_index=2))
+- **[wapy.dev](https://www.wapy.dev)** — open-source, self-hostable subscription and recurring expense tracker ([IG](https://www.instagram.com/p/Dc5tqJxkmNz/?img_index=3))
+- **[keeper.sh](https://www.keeper.sh)** — open-source calendar sync across Google, Outlook, iCloud, and Fastmail ([IG](https://www.instagram.com/p/Dc5tqJxkmNz/?img_index=4))
+- **[ackee.electerious.com](https://ackee.electerious.com)** — self-hosted Node.js privacy-focused website analytics ([IG](https://www.instagram.com/p/Dc5tqJxkmNz/?img_index=5))
+- **[itskovacs/TRIP](https://github.com/itskovacs/TRIP)** — open-source, self-hostable minimalist map tracker and trip planner ([IG](https://www.instagram.com/p/Dc5tqJxkmNz/?img_index=6))
+- **[penpot.app](https://penpot.app)** — open-source design and prototyping platform (Figma alternative) ([IG](https://www.instagram.com/p/DcCaCKFEuQK/?img_index=2))
+- **[appflowy.com](https://appflowy.com)** — open-source AI collaborative workspace (Notion alternative) ([IG](https://www.instagram.com/p/DcCaCKFEuQK/?img_index=3))
+- **[nextcloud.com](https://nextcloud.com)** — self-hosted open-source cloud storage and collaboration (Dropbox alternative) ([IG](https://www.instagram.com/p/DcCaCKFEuQK/?img_index=4))
+- **[plane.so](https://plane.so)** — open-source project management platform (Jira/Linear alternative) ([IG](https://www.instagram.com/p/DcCaCKFEuQK/?img_index=5))
+- **[zulip.com](https://zulip.com)** — open-source team chat server (Slack alternative) ([IG](https://www.instagram.com/p/DcCaCKFEuQK/?img_index=6))
+- **[nocodb.com](https://nocodb.com/)** — Open-source, self-hosted database-to-spreadsheet platform ([IG](https://www.instagram.com/p/Dbt51SCh8XM/))
+- **[orabrowser.com](https://www.orabrowser.com)** — open-source macOS browser built with Swift and WebKit (Arc alternative) ([IG](https://www.instagram.com/p/DciyhdEEliw/?img_index=2))
+- **[recordly.dev](https://recordly.dev)** — open-source screen recording tool with auto-zooms and smooth cursor (Screen Studio alternative) ([IG](https://www.instagram.com/p/DcIyhdEEliw/?img_index=3))
+- **[snapzy.app](https://snapzy.app)** — lightweight native open-source macOS screen capture app (CleanShot X alternative) ([IG](https://www.instagram.com/p/DcIyhdEEliw/?img_index=4))
+- **[maccy.app](https://maccy.app)** — lightweight open-source clipboard manager for macOS (Paste alternative) ([IG](https://www.instagram.com/p/DcIyhdEEliw/?img_index=6))
+
+<sub>[↑ Back to top](#table-of-contents)</sub>
+
+---
+
+## 💳 Services & APIs (Indonesia & Global)
+
+> Local Indonesian and global gateways for payments, WhatsApp messaging, digital top-ups/PPOB, shipping, email, OTP, and open data.
+
+### Payment Gateway
+
+#### Indonesia
+
+- **[Midtrans](https://midtrans.com)** — Leading Indonesian payment gateway (by GoTo Financial) supporting cards, virtual accounts, e-wallets, QRIS, and retail outlets.
+- **[Xendit](https://www.xendit.co)** — Developer-first payment infrastructure across Indonesia and Southeast Asia for collections, disbursements, and recurring billing.
+- **[Tripay](https://tripay.co.id)** — Indonesian payment aggregator and gateway popular with SMEs and digital-goods sellers for QRIS, virtual accounts, e-wallets, retail outlets, and payouts.
+- **[Flip for Business](https://flip.id/business)** — Business payment platform for automated disbursements, bank transfers, and payment acceptance (virtual accounts, QRIS, e-wallets) across Indonesia.
+- **[Tokopay](https://tokopay.id)** — Lightweight Indonesian payment gateway for e-commerce and digital merchants offering QRIS, virtual accounts, e-wallets, and automated webhooks.
+- **[Durianpay](https://durianpay.id)** — Unified Indonesian payment gateway with a checkout stack covering cards, virtual accounts, e-wallets, QRIS, paylater, and disbursements.
+- **[Brick](https://onebrick.io)** — Open-finance and BI-licensed payment infrastructure offering virtual accounts, QRIS, e-wallets, BI-FAST bulk disbursements, and account verification APIs.
+- **[DOKU](https://www.doku.com)** — One of Indonesia's earliest and most established enterprise payment gateways supporting multi-channel online and offline payments.
+- **[Duitku](https://www.duitku.com)** — Developer-friendly Indonesian payment gateway widely used by SaaS, gaming, and SMEs for virtual accounts, e-wallets, QRIS, and cards.
+- **[iPaymu](https://ipaymu.com)** — Indonesian payment gateway providing instant checkout, QRIS, virtual accounts, e-wallets, COD, and mass disbursements.
+- **[Faspay](https://www.faspay.co.id)** — Bank-licensed Indonesian payment gateway offering enterprise online payments, virtual accounts, e-wallets, credit cards, and send-money APIs.
+- **[Finpay](https://www.finpay.id)** — Digital payment gateway by Finnet Indonesia (Telkom Group) covering cards, virtual accounts, QRIS, e-wallets, and bill payments.
+- **[OY! Indonesia](https://oyindonesia.com)** — Money-movement and payment orchestration platform for bulk disbursements, virtual accounts, QRIS, e-wallets, and cross-border transfers.
+- **[Espay](https://espay.id)** — Indonesian payment gateway offering virtual accounts, direct debit, QRIS, e-wallets, credit cards, and invoice payments.
+- **[Nicepay](https://www.nicepay.co.id)** — Payment gateway supporting credit cards, virtual accounts, QRIS, e-wallets, direct debit, and convenience stores in Indonesia.
+- **[Mayar](https://mayar.id)** — All-in-one commerce and payment platform for creators and SMEs featuring payment links, subscriptions, digital products, and local checkout channels.
+- **[Prismalink](https://prismalink.co.id)** — Indonesian payment gateway specializing in virtual accounts, QRIS, e-wallets, cards, and direct bank integrations for enterprises.
+- **[Winpay](https://www.winpay.id)** — Indonesian payment gateway offering virtual accounts, QRIS, e-wallets, retail outlets, and credit card acceptance.
+- **[Paylabs](https://paylabs.co.id)** — Full-stack Indonesian payment gateway providing QRIS, virtual accounts, e-wallets, cards, paylater, and offline EDC solutions.
+- **[iPay88 Indonesia](https://ipay88.co.id)** — Regional Southeast Asian payment gateway offering online payment switching, cards, virtual accounts, e-wallets, and QRIS.
+- **[BCA API](https://developer.bca.co.id)** — Official developer API portal from Bank Central Asia for direct virtual accounts, transfers, balance checks, and QRIS integration.
+
+#### Global / International & Merchant of Record
+
+- **[Stripe](https://stripe.com)** — Industry-standard developer payment infrastructure for cards, local payment methods, subscriptions, marketplaces (Connect), and global billing.
+- **[Paddle](https://www.paddle.com)** — Merchant of Record (MoR) built for SaaS companies handling global checkout, subscriptions, chargebacks, and sales tax/VAT compliance.
+- **[Lemon Squeezy](https://www.lemonsqueezy.com)** — Merchant of Record (owned by Stripe) for software, SaaS, and digital products with built-in global tax, license keys, and affiliate tools.
+- **[Polar](https://polar.sh)** — Developer-focused Merchant of Record tailored for open-source creators, SaaS, and digital goods with GitHub/Discord automations and global tax handling.
+- **[Creem](https://www.creem.io)** — Modern Merchant of Record built for indie SaaS and AI products handling global VAT/GST, checkout, and cross-border compliance.
+- **[Dodo Payments](https://dodopayments.com)** — Merchant of Record for SaaS, AI apps, and digital goods supporting global cards, PayPal, and emerging-market methods like UPI.
+- **[PayPal](https://www.paypal.com/business)** — Widely recognized global payment platform supporting digital wallets, credit/debit cards, Pay Later, and cross-border checkout.
+- **[Braintree](https://www.braintreepayments.com)** — Full-stack payment platform (a PayPal service) offering cards, PayPal, Venmo, Apple Pay, Google Pay, and recurring billing.
+- **[Adyen](https://www.adyen.com)** — Enterprise end-to-end global payments platform unifying online, mobile, and in-person POS transactions with direct acquiring.
+- **[Square](https://squareup.com)** — Integrated payments and commerce platform covering online checkout, invoicing, and in-person POS hardware for businesses.
+- **[Checkout.com](https://www.checkout.com)** — High-volume global payment processor and acquirer focused on enterprise conversion, multi-currency settlement, and fraud controls.
+- **[Mollie](https://www.mollie.com)** — European-focused payment gateway offering simple APIs for cards and regional methods like iDEAL, Bancontact, and SEPA.
+- **[Razorpay](https://razorpay.com)** — Leading Indian payment gateway and banking platform supporting UPI, cards, netbanking, subscriptions, and international payments.
+- **[Wise Business](https://wise.com/business)** — Multi-currency business account and cross-border payout API with mid-market FX rates for international transfers and receiving funds.
+- **[2Checkout (Verifone)](https://www.2checkout.com)** — Global monetization platform supporting both traditional PSP processing and Merchant of Record billing for digital goods and SaaS.
+
+### WhatsApp Gateway
+
+#### Indonesia
+
+- **[Fonnte](https://fonnte.com)** — Popular Indonesian WhatsApp gateway offering REST API, webhooks, media/button messages, auto-reply, and multi-device support.
+- **[OneSender](https://onesender.net)** — Developer-friendly Indonesian WhatsApp gateway with ready-made plugins for WordPress/WooCommerce, WHMCS, Google Forms, and local form builders.
+- **[Wablas](https://wablas.com)** — Indonesian WhatsApp API gateway with scheduled broadcasts, auto-responders, webhooks, multi-device management, and server load balancing.
+- **[WatZap](https://watzap.id)** — Indonesian WhatsApp API provider supporting official Meta integration, shared CS inbox, OTP/template messages, and Node.js SDK.
+- **[StarSender](https://starsender.id)** — Indonesian WhatsApp gateway for SMEs and developers with QR-linked device management, real-time inbox, and simple REST API.
+- **[Kirim.chat](https://kirim.chat)** — Omnichannel CRM and WhatsApp Business API platform with unified inbox, multi-agent routing, AI chatbots, broadcasts, and coexistence mode.
+- **[Mekari Qontak](https://qontak.com)** — Official Meta BSP in Indonesia combining omnichannel CRM, WhatsApp Business API, chat blast, multi-agent support, and LLM chatbots.
+- **[Kata.ai](https://kata.ai)** — Indonesian conversational AI platform specializing in Bahasa Indonesia NLP chatbots integrated with WhatsApp Business API.
+- **[Jatis Mobile](https://jatismobile.com)** — Indonesian enterprise messaging provider and official Meta BSP offering WhatsApp Business API, COSTER helpdesk, and AI chatbots.
+- **[NusaContact](https://nusacontact.com)** — Indonesian omnichannel WhatsApp conversation management and multi-agent platform by nusa.id cloud (Nusanet).
+
+#### Global / Official BSP & Cloud API
+
+- **[Meta WhatsApp Cloud API](https://developers.facebook.com/docs/whatsapp/cloud-api)** — Official Meta-hosted WhatsApp Business Platform API with direct Cloud API access, webhooks, and template messaging.
+- **[Twilio](https://www.twilio.com/en-us/messaging/channels/whatsapp)** — Global programmable communications platform and Meta BSP offering WhatsApp API alongside SMS, voice, and email.
+- **[Infobip](https://www.infobip.com/whatsapp-business)** — Enterprise CPaaS and official Meta BSP for high-volume WhatsApp notifications, OTPs, chatbots, and omnichannel messaging.
+- **[Vonage](https://www.vonage.com/communications-apis/messages)** — Global CPaaS providing unified Messages API support for WhatsApp, SMS, MMS, and social messaging channels.
+- **[Bird (MessageBird)](https://bird.com)** — Omnichannel cloud communications platform and Meta BSP for WhatsApp marketing, support, and transactional messaging.
+- **[360dialog](https://www.360dialog.com)** — API-first official Meta BSP focused on direct, low-overhead WhatsApp Business API access and partner integrations.
+- **[Wati](https://www.wati.io)** — Official WhatsApp Business API platform built for SMBs with shared team inbox, no-code chatbot builder, and broadcast campaigns.
+- **[Respond.io](https://respond.io)** — Business messaging and omnichannel CRM platform with official WhatsApp Business API, workflow automation, and AI agents.
+- **[Gupshup](https://www.gupshup.io)** — Global conversational messaging platform and Meta BSP offering WhatsApp API, AI agents, and campaign automation.
+
+#### Open-Source / Self-Hosted
+
+- **[WAHA (WhatsApp HTTP API)](https://github.com/devlikeapro/waha)** — Dockerized self-hosted REST API server wrapping pluggable WhatsApp engines (Baileys, whatsapp-web.js) with webhooks.
+- **[Evolution API](https://github.com/evolution-foundation/evolution-api)** — Feature-rich self-hosted WhatsApp REST API built on Node.js/TypeScript and Baileys with multi-instance, Chatwoot, Typebot, and AI integrations.
+- **[Baileys](https://github.com/WhiskeySockets/Baileys)** — Lightweight TypeScript/Node.js library implementing WhatsApp Web's multi-device WebSocket protocol directly without a browser.
+- **[whatsapp-web.js](https://github.com/pedroslopez/whatsapp-web.js)** — Node.js library that automates WhatsApp Web via Puppeteer/headless Chromium for scripting bots and integrations.
+- **[whatsmeow](https://github.com/tulir/whatsmeow)** — High-performance Go library implementing the WhatsApp Web multi-device protocol natively without browser overhead.
+
+### Top Up / PPOB & Game Voucher APIs
+
+#### Indonesia
+
+- **[Digiflazz](https://digiflazz.com)** — Leading Indonesian H2H marketplace connecting PPOB/digital product buyers and sellers for airtime, data, PLN, e-wallets, and game vouchers via API.
+- **[VocaGame Bisnis](https://bisnis.vocagame.com)** — Game top-up & digital voucher reseller platform offering business APIs, white-label top-up web stores, and auto-check game ID validation.
+- **[VIP-Reseller (Game Feature API)](https://vip-reseller.co.id/page/api/game-feature)** — Popular Indonesian H2H supplier and reseller panel for automated game top-ups, vouchers, PPOB, and digital products.
+- **[IAK (Indobest Artha Kreasi)](https://iak.id)** — Established B2B digital product aggregator offering developer-friendly prepaid, postpaid PPOB, PLN, and game voucher APIs (formerly MobilePulsa).
+- **[Apigames](https://apigames.id)** — Game top-up API gateway bridging automated orders to major publishers and platforms like Kiosgamer, UniPin, Smile.One, and Razer.
+- **[Lapakgaming Reseller](https://www.lapakgaming.com)** — Game top-up platform with a Reseller API (product catalog, order execution, balance check, and webhooks) for automated game voucher storefronts.
+- **[PortalPulsa](https://portalpulsa.com)** — Indonesian distributor of airtime, data packages, PLN tokens, game vouchers, and PPOB with API, WhatsApp, and Telegram order channels.
+- **[Serpul](https://serpul.co.id)** — PPOB & H2H digital product server platform providing fast automated transactions for mobile credit, data, bills, and vouchers.
+- **[Ayoconnect](https://ayoconnect.com)** — Enterprise open-finance and full-stack biller/PPOB aggregator serving banks, fintechs, and large digital platforms across Southeast Asia.
+- **[Alterra Bills](https://alterrabills.id)** — Enterprise-grade B2B bill payment and digital goods aggregator (formerly Sepulsa) built for high-volume utility, telco, and fintech integrations.
+- **[UniPin](https://www.unipin.com)** — Southeast Asia-focused game voucher and direct top-up ecosystem providing reseller/developer APIs for in-game currencies and game keys.
+
+> _Note: **OkeConnect** is also widely used in Indonesia for H2H/PPOB (OrderKuota ecosystem), without a single standalone public API domain._
+
+#### Global / International
+
+- **[Reloadly](https://developers.reloadly.com)** — Developer-first cloud API for global mobile airtime/data top-ups, digital gift cards, and utility bill payments with sandbox environments.
+- **[DT One](https://developers.dtone.com)** — Large B2B digital micropayments network offering APIs for international mobile top-ups, data bundles, gaming vouchers, and gift cards.
+- **[DingConnect](https://www.dingconnect.com)** — Global mobile top-up and recharge API platform connecting businesses to telecom operators worldwide.
+- **[Codapayments (Codashop)](https://www.codapayments.com)** — Major game monetization and direct-to-player top-up infrastructure partnering with global publishers for local-payment in-game currency delivery.
+- **[Razer Gold](https://gold.razer.com)** — Unified virtual gaming credit and global PIN/distribution channel covering thousands of game titles and in-game item stores.
+- **[Zendit](https://zendit.io)** — API-first digital goods, gift card, and game top-up platform designed for fintechs, digital wallets, and Web3 apps.
+- **[Bitrefill](https://www.bitrefill.com)** — Crypto-friendly global digital goods platform for gift cards, mobile refills, and game vouchers payable via Bitcoin, Lightning, and stablecoins.
+- **[Giftbit](https://www.giftbit.com)** — Self-serve digital gift card API built for automated rewards, promotional incentives, and survey payouts with tracking and reissuing.
+- **[Tremendous](https://developers.tremendous.com)** — Global payout and rewards API for programmatic disbursement via digital gift cards, prepaid Visa/Mastercard, PayPal, and bank transfers.
+
+### Shipping & Logistics (Indonesia & Global)
+
+- **[RajaOngkir](https://rajaongkir.com)** — Popular Indonesian shipping cost calculator and multi-courier delivery API (now part of Komerce).
+- **[Biteship](https://biteship.com)** — Indonesian shipping aggregator API covering 30+ couriers for rates, pickup orders, and real-time tracking.
+- **[KiriminAja](https://kiriminaja.com)** — Indonesian logistics aggregator with Open API and SDKs for coverage, pricing, order creation, and webhooks.
+- **[Shipper](https://shipper.id)** — End-to-end Indonesian logistics and fulfillment aggregator API with multi-courier rates, AWB booking, pickup, and tracking.
+- **[BinderByte](https://binderbyte.com)** — Indonesian developer API for multi-courier AWB tracking (`cek resi`), shipping rates, and regional data.
+- **[Shippo](https://goshippo.com)** — Global multi-carrier shipping API for rate shopping, label generation, address validation, and tracking.
+- **[EasyPost](https://www.easypost.com)** — Global developer-first shipping API unifying 100+ carriers for labels, tracking webhooks, and insurance.
+- **[AfterShip](https://www.aftership.com)** — Global post-purchase shipment tracking API supporting 1,000+ carriers with webhook status updates.
+
+### Email Transactional
+
+- **[Resend](https://resend.com)** — Modern developer-friendly transactional email API with React Email support and clean SDKs.
+- **[Postmark](https://postmarkapp.com)** — High-deliverability transactional email service focused on fast delivery and isolated message streams.
+- **[Mailgun](https://www.mailgun.com)** — Scalable email API and SMTP relay with inbound routing, validation, and delivery analytics.
+- **[Brevo](https://www.brevo.com)** — Transactional email, SMTP, and SMS API (formerly Sendinblue) with generous free tier and marketing tools.
+- **[SendGrid](https://sendgrid.com)** — Twilio-owned cloud email delivery platform for high-volume transactional and marketing emails.
+- **[Amazon SES](https://aws.amazon.com/ses/)** — Ultra-low-cost AWS email sending and receiving service via API or SMTP for high-volume workloads.
+- **[Plunk](https://www.useplunk.com)** — Open-source, developer-friendly email platform combining transactional emails, campaigns, and automations.
+- **[ZeptoMail](https://www.zoho.com/zeptomail/)** — Zoho's dedicated transactional email API/SMTP service separated from marketing traffic for deliverability.
+
+### SMS, OTP & Push
+
+- **[Twilio](https://www.twilio.com)** — Global cloud communications API for SMS, Verify (OTP), voice, and WhatsApp messaging.
+- **[Vonage](https://www.vonage.com)** — Global CPaaS APIs for SMS, Verify (2FA/OTP), voice, and multichannel messaging.
+- **[Zenziva](https://zenziva.id)** — Indonesian SMS gateway, SMS masking, voice OTP, and WhatsApp Business API provider.
+- **[Verihubs](https://verihubs.com)** — Indonesian AI-powered verification platform offering SMS/WhatsApp OTP, fallback routing, and KYC APIs.
+- **[Fazpass](https://fazpass.com)** — Indonesian omnichannel OTP and authentication API with smart routing across SMS, WhatsApp, and fallback channels.
+- **[Firebase Cloud Messaging (FCM)](https://firebase.google.com/docs/cloud-messaging)** — Free Google cross-platform push notification service for Android, iOS, and web apps.
+- **[OneSignal](https://onesignal.com)** — Customer engagement API for mobile push, web push, email, SMS, and in-app notifications.
+- **[Knock](https://knock.app)** — Developer notification infrastructure API for orchestrating push, email, SMS, Slack, and in-app feeds.
+- **[Novu](https://novu.co)** — Open-source notification infrastructure unifying email, SMS, push, chat, and in-app inbox workflows.
+
+### Indonesian Open Data & Utilities
+
+- **[emsifa/api-wilayah-indonesia](https://github.com/emsifa/api-wilayah-indonesia)** — Popular open-source static JSON API for Indonesian administrative regions (province to village).
+- **[wilayah.id](https://wilayah.id)** — Clean static API serving Indonesian administrative area data sourced from Kemendagri (`cahyadsn/wilayah`).
+- **[Satu Data Indonesia](https://data.go.id)** — Official Indonesian government open data portal publishing cross-ministry public datasets and APIs.
+- **[API Hari Libur Nasional (guangrei)](https://github.com/guangrei/APIHariLibur_V2)** — Open-source JSON API for Indonesian national holidays sourced from Google Calendar.
+- **[api-hari-libur (andifahruddinakas)](https://github.com/andifahruddinakas/api-hari-libur)** — Lightweight static API for Indonesian national holidays and collective leave (`cuti bersama`).
+- **[holidayApi (ilramdhan)](https://github.com/ilramdhan/holidayApi)** — Go REST API with Swagger docs serving Indonesian public holidays and collective leave based on SKB 3 Menteri.
+- **[titimangsa](https://github.com/sangkan-dev/titimangsa)** — Indonesian holiday and business-day calculation toolkit for payroll, attendance, and scheduling workflows.
+
+<sub>[↑ Back to top](#table-of-contents)</sub>
 
 ---
 
@@ -1015,28 +1198,3 @@ Quick navigation to every category and its sub-sections:
 ### Other
 
 - https://nanoreview.net/ — compare CPUs, processors, laptops, and more
-## 💳 Services & APIs (Indonesia)
-
-### WhatsApp Gateway
-
-- https://fonnte.com/
-- https://onesender.net/
-
-### Top Up
-
-- https://id.digiflazz.com/
-- https://bisnis.vocagame.com/
-- https://vip-reseller.co.id/page/api/game-feature
-
-### Payment Gateway
-
-- https://midtrans.com
-- https://tripay.co.id/
-- https://flip.id/business
-- https://tokopay.id/
-- https://durianpay.id/
-- https://www.xendit.co/
-- https://www.onebrick.io/
-
----
-
