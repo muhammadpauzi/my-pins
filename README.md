@@ -1112,89 +1112,523 @@ Quick navigation to every category and its sub-sections:
 
 ## 🤖 AI Tools
 
+> AI platforms, free AI-generated media, coding-agent skills, and open-source AI tools.
+
 ### AI Platforms
 
-- https://huggingface.co
-- https://domoai.app
-- https://www.heygen.com
-- https://elevenlabs.io/app/speech-synthesis
-- https://uifaces.co
-- https://speechma.com
-- https://pushkeen.ai
-- https://chat.openai.com — ChatGPT
-- https://claude.ai
-- https://gemini.google.com
-- https://perplexity.ai — AI search
-- https://www.cursor.com — AI code editor
-- https://v0.dev — generate UI from prompts
-- https://bolt.new — build full apps from a prompt
-- https://lovable.dev
-- https://github.com/features/copilot
-- https://www.midjourney.com
-- https://leonardo.ai
+- **[huggingface.co](https://huggingface.co)** — We’re on a journey to advance and democratize artificial intelligence through open source and open science.
+- **[domoai.app](https://domoai.app)** — Create stunning videos from text, images, or footage. Generate, stylize, and upscale all in one AI creative studio.
+- **[heygen.com](https://www.heygen.com)** — Be your best self, every time. Create clear, confident AI videos with your Personal Avatar—your face and voice, without filming every...
+- **[elevenlabs.io](https://elevenlabs.io/app/speech-synthesis)** — Create realistic speech with our AI speech synthesis model.
+- **[uifaces.co](https://uifaces.co)** — Free library of AI-generated avatars for UI design mockups and prototypes.
+- **[speechma.com](https://speechma.com)** — Free AI voice generator and text to speech online: type text, pick from 2,300+ realistic AI voices in 75+ languages and download MP3.
+- **[pushkeen.ai](https://pushkeen.ai)** — Browse the best push notifications from the iOS apps.
+- **[chat.openai.com](https://chat.openai.com)** — ChatGPT
+- **[claude.ai](https://claude.ai)**
+- **[gemini.google.com](https://gemini.google.com)** — Meet Gemini, Google’s AI assistant. Get help with writing, planning, brainstorming, and more. Experience the power of generative AI.
+- **[perplexity.ai](https://perplexity.ai)** — AI search
+- **[cursor.com](https://www.cursor.com)** — AI code editor
+- **[v0.dev](https://v0.dev)** — generate UI from prompts
+- **[bolt.new](https://bolt.new)** — build full apps from a prompt
+- **[lovable.dev](https://lovable.dev)**
+- **[features/copilot](https://github.com/features/copilot)** — GitHub Copilot works every step of the way, from an open issue to reviewing and merging a pull request.
+- **[midjourney.com](https://www.midjourney.com)**
+- **[leonardo.ai](https://leonardo.ai)**
+
+### AI Agent Skills & Open-Source Tools
+
+- **[anomalyco/bloodshot](https://github.com/anomalyco/bloodshot)** — open-source, code-first film studio combining 3D modeling, physics, animation, editing, and sound mixing for AI coding agents
+- **[nv-tlabs/kimodo](https://github.com/nv-tlabs/kimodo)** — open-source kinematic motion diffusion model by NVIDIA (text-to-3D humanoid motion)
+- **[toyxyz/toyxyz_RGBMocap](https://github.com/toyxyz/toyxyz_RGBMocap)** — free local GPU AI tool turning ordinary video into 3D motion capture (FBX, BVH, Blender)
+- **[KittenML/KittenTTS](https://github.com/KittenML/KittenTTS)** — open-source text-to-speech model with near-instant voice cloning (KittenTTS 2)
+- **[petergyang/human-review](https://github.com/petergyang/human-review)** — skill to visually edit HTML/Markdown, leave inline comments, and send batched feedback to AI coding agents
+- **[Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic)** — open-source coding-agent skill (Cinetic v3) that generates 1080p60 cinematic launch films with motion design and music
+- **[Leonxlnx/earshot](https://github.com/Leonxlnx/earshot)** — open-source CLI/MCP/Claude Code plugin that generates sound effects from text and auditions audio clips
+- **[Clipwing/skills](https://github.com/Clipwing/skills)** — Real SFX Claude skill that scans video timelines and syncs real sound effects on the exact frame
+- **[elvarofficial/teardown](https://github.com/elvarofficial/teardown)** — AI agent skill for generating smooth animated exploded-view technical teardown visuals
+- **[wheresryan22/anatomy](https://github.com/wheresryan22/anatomy)** — AI agent skill for generating clean isometric technical cutaway/anatomy illustrations
+- **[AirsupHQ/factory-skill](https://github.com/AirsupHQ/factory-skill)** — isometric factory-style animated diagram skill for AI agents
+- **[Aryanutkarsh/SeeCode](https://github.com/Aryanutkarsh/SeeCode)** — exploded-view and isometric technical diagram generation skill for AI agents
+- **[Garinmckayl/anima](https://github.com/Garinmckayl/anima)** — dark-mode animated scientific schematic skill (physics, chemistry, biology) for AI agents
+- **[yihui-dev/awesome-opus5-5-videos](https://github.com/yihui-dev/awesome-opus5-5-videos)** — 703 free copy-paste Claude prompts for 3D animations, explainers, and mini-games ([IG](https://www.instagram.com/p/Dfvl3VCTQTt/))
+- **[ship.studio](https://www.ship.studio)** — free open-source desktop app for agentic dev combining Claude Code, GitHub, and Vercel ([IG](https://www.instagram.com/p/DcIyhdEEliw/?img_index=5))
+- 4 Must-Know SEO Plugins for Claude AI (`@launchwithmark`) — Claude SEO, Search Console connection, Open SEO, GEO Optimizer ([IG](https://www.instagram.com/p/Df5OUOCh2bM/))
 
 ### AI-Generated Images (Free)
 
-- https://stockcake.com
-- https://www.lummi.ai
+- **[stockcake.com](https://stockcake.com)**
+- **[lummi.ai](https://www.lummi.ai)** — Browse our collection of unique, royalty-free AI stock photos, illustrations, and 3D.
 
 ### AI-Generated Music (Free)
 
-- https://stocktune.com
+- **[stocktune.com](https://stocktune.com)**
+
+<sub>[↑ Back to top](#table-of-contents)</sub>
 
 ---
 
 ## 📚 Learning & Reference
 
+> Tutorials, documentation hubs, design & prompting notes, and curated Instagram creator sources.
+
 ### Learning Platforms
 
-- https://learnxinyminutes.com
-- https://learnjavascript.online
-- https://www.classcentral.com/report/free-developer-it-certifications/ — free IT certifications
-- https://roadmap.sh — developer roadmaps
-- https://developer.mozilla.org — MDN Web Docs
-- https://web.dev — modern web best practices
-- https://javascript.info — the modern JS tutorial
-- https://www.freecodecamp.org
-- https://www.theodinproject.com
-- https://fullstackopen.com
-- https://frontendmasters.com
-- https://patterns.dev — modern web app patterns
-- https://every-layout.dev — resilient CSS layouts
+- **[learnxinyminutes.com](https://learnxinyminutes.com)** — Learn X in Y Minutes: Scenic Programming Language Tours
+- **[learnjavascript.online](https://learnjavascript.online)** — Learn JavaScript is the easiest, most interactive way to learn & practice modern JavaScript online.
+- **[classcentral.com](https://www.classcentral.com/report/free-developer-it-certifications/)** — free IT certifications
+- **[roadmap.sh](https://roadmap.sh)** — developer roadmaps
+- **[developer.mozilla.org](https://developer.mozilla.org)** — MDN Web Docs
+- **[web.dev](https://web.dev)** — modern web best practices
+- **[javascript.info](https://javascript.info)** — the modern JS tutorial
+- **[freecodecamp.org](https://www.freecodecamp.org)** — Learn to Code for Free
+- **[theodinproject.com](https://www.theodinproject.com)** — The Odin Project empowers aspiring web developers to learn together for free
+- **[fullstackopen.com](https://fullstackopen.com)** — Helsingin yliopiston ja Houston Inc:n kaikille avoin ja ilmainen moderniin JavaScript-pohjaiseen web-sovelluskehitykseen keskittyvä kurssi.
+- **[frontendmasters.com](https://frontendmasters.com)** — Frontend Masters is now Master.dev. Learn from engineers at Netflix, Google and Anthropic, and put AI to work in how you code and what you...
+- **[patterns.dev](https://patterns.dev)** — modern web app patterns
+- **[every-layout.dev](https://every-layout.dev)** — resilient CSS layouts
 
 ### GraphQL Guides
 
-- [Part 1 — Setup](https://javascript.plainenglish.io/writing-a-node-js-graphql-backend-that-actually-scales-a-complete-guide-part-1-setup-cddceae25bdc)
-- [Part 2](https://javascript.plainenglish.io/writing-a-node-js-graphql-backend-that-actually-scales-bd5b3411b293)
-- [Part 3](https://javascript.plainenglish.io/writing-a-node-js-graphql-backend-that-actually-scales-d20c920a4494)
+- **[Part 1 — Setup](https://javascript.plainenglish.io/writing-a-node-js-graphql-backend-that-actually-scales-a-complete-guide-part-1-setup-cddceae25bdc)**
+- **[Part 2](https://javascript.plainenglish.io/writing-a-node-js-graphql-backend-that-actually-scales-bd5b3411b293)**
+- **[Part 3](https://javascript.plainenglish.io/writing-a-node-js-graphql-backend-that-actually-scales-d20c920a4494)**
+
+### Design Laws, UI/UX & CSS Hacks
+
+#### 20 Design Laws to Give Claude
+
+> Source: [`@charles.unemployed`](https://www.instagram.com/charles.unemployed/)
+
+1. **Aesthetic-usability effect** — People think a good-looking design is easier to use, and forgive its small flaws.
+2. **Law of proximity** — Things placed close together get read as a group.
+3. **Von Restorff effect** — When similar things sit together, the one that's different is the one people notice and remember.
+4. **Zeigarnik effect** — Unfinished tasks stick in your head way more than finished ones.
+5. **Tesler's law** — Some complexity can't be removed, only moved, so the app should carry it instead of the user.
+6. **Law of Prägnanz** — We read complex images as the simplest shape we can.
+7. **Serial position effect** — People remember the first and last items in a list best.
+8. **Progressive disclosure** — Show the essentials first and reveal advanced options only when someone asks.
+9. **Law of common region** — Things inside the same box or background get read as a group.
+10. **Goal-gradient effect** — The closer you are to a goal, the harder you push to finish it.
+11. **Law of similarity** — Things that look alike get read as related and expected to work alike.
+12. **Recognition over recall** — Picking from what's on screen is easier than remembering it.
+13. **Pareto principle** — Roughly 80% of the use comes from 20% of the features.
+14. **Occam's razor** — When two options work equally well, go with the one that has fewer parts.
+15. **Parkinson's law** — A task stretches to fill the time it's given, so make it quicker than people expect.
+16. **Uniform connectedness** — Things joined by a line or frame read as more related than things that aren't.
+17. **Paradox of the active user** — Nobody reads the manual, they just start using it, so teach in context.
+18. **Cognitive load** — The mental effort a screen takes, so cut anything that costs effort without helping.
+19. **Default effect** — Most people keep whatever's already selected.
+20. **Peak-end rule** — People judge an experience by its best moment and its end, not the average.
+
+#### 20 UI Tips to Send to Claude for Better Design
+
+> Source: [`@murphmaxxing`](https://www.instagram.com/p/De7aochhik3/) — _Small UX details from Apple, Linear, Gmail, Stripe, and Amazon that make an app feel expensive._
+
+1. Skeleton loaders
+2. Optimistic updates
+3. Command menu
+4. Shortcut hints
+5. Undo toasts
+6. Stale-while-revalidate
+7. Pre-rendering
+8. BlurHash placeholders
+9. View transitions
+10. Swipe-to-dismiss sheets
+11. Interruptible animations
+12. Predictive back
+13. Hit slop
+14. Safe area insets
+15. One-time code autofill
+16. Tabular numbers
+17. Balanced headlines
+18. Continuous corners
+19. Idempotency keys
+20. Amazon safe triangle
+
+#### 20 Principles of UX & Animation
+
+> Source: [`@charles.unemployed`](https://www.instagram.com/p/DfphRvFBx54/) — _Credits: Raphael Salaja's [userinterface.wiki](https://userinterface.wiki), Disney's The Illusion of Life, Jon Yablonski's Laws of UX, and Emil Kowalski._
+
+1. **Squash & stretch** — Things squish on impact and stretch in motion, which gives them weight.
+2. **Anticipation wind-up** — A small pull back before the big move, so people see it coming.
+3. **Staging the focus** — Direct the eye to one thing at a time.
+4. **Pose to pose** — Set the key poses and let the browser fill in the frames between.
+5. **Follow through** — Parts keep moving after the main body stops, then settle.
+6. **Slow in & slow out** — Speed up and slow down, never move at a constant speed.
+7. **Moving in arcs** — Move along curves, not straight lines.
+8. **Secondary action** — A small flourish that backs up the main action.
+9. **Snappy timing** — Duration sets the feel, so keep UI animations under 300ms.
+10. **Exaggerated feedback** — Push it past real so the moment lands.
+11. **Solid drawing in 3D** — Give flat things depth and volume.
+12. **Overall appeal** — The sum of every detail, done with care.
+13. **Fitts's law** — Bigger, closer targets are faster to hit.
+14. **Bigger hit areas** — The clickable area can be bigger than it looks.
+15. **Hick's law** — More choices mean slower decisions.
+16. **Miller's law** — We hold about 7 things in mind at once, so chunk information.
+17. **Doherty threshold** — Respond within 400ms or it feels slow.
+18. **Postel's law** — Accept messy input, give back clean output.
+19. **Jakob's law** — People expect your app to work like the apps they already use.
+20. **Frequency of use** — The more often something is used, the less it should animate.
+
+#### 10 Niche Design Hacks (CSS Rules for AI Agents)
+
+> Source: [`@charles.unemployed`](https://www.instagram.com/p/DfxOhZmyLXz/)
+
+1. **Concentric radius** — Nested rounded corners: make the inner radius the outer radius minus the padding.
+2. **Alpha borders** — Use alpha colors like `rgb(0 0 0 / 0.12)` instead of solid hex so they blend into any background.
+3. **OKLCH palettes** — Build palettes in OKLCH instead of HSL so equal lightness actually looks equal.
+4. **OKLCH gradients** — Add `in oklch` (e.g. `linear-gradient(90deg in oklch, blue, orange)`) so gradients don't go grey in the middle.
+5. **Matched icon weight** — Match the icon's stroke width to the weight of the text next to it.
+6. **Masked edges** — Fade carousel edges with `mask: linear-gradient(90deg, transparent, black 15% 85%, transparent)`.
+7. **Blurred icon swaps** — Blur the outgoing icon as it fades out (`filter: blur(4px)`).
+8. **Dark mode depth** — Show depth with lighter surfaces, because shadows barely show up.
+9. **Dynamic viewport** — For full-height sections, use `100dvh` instead of `100vh` (which breaks in Safari).
+10. **Multiply blending** — On product shots with a white background, use `mix-blend-mode: multiply` so the white disappears.
+
+#### 10 Niche Typography Hacks (CSS Rules for AI Agents)
+
+> Source: [`@charles.unemployed`](https://www.instagram.com/p/Dfzq7tSSEER/)
+
+1. **Reserved bold width** — Reserve bold width on tabs so selecting one doesn't shift layout: make `.tab` `inline-grid`, stack the label with a hidden bold copy in `grid-area: 1 / 1` via `.tab::after { content: attr(data-text); font-weight: 700; visibility: hidden }`.
+2. **Text-box trim** — On labels and buttons: `text-box-trim: trim-both; text-box-edge: cap alphabetic` so text sits truly centered.
+3. **Underline offset** — On links: `text-underline-offset: 0.2em` so underlines clear descenders (`g`, `y`).
+4. **Superscript spacing** — `sup { line-height: 0; position: relative; vertical-align: baseline; top: -0.5em }` so superscripts don't push lines apart.
+5. **Fluid type** — On headlines: `font-size: clamp(2rem, 1rem + 5vw, 4rem)` instead of jumping sizes at breakpoints.
+6. **Small caps acronyms** — Use `font-variant-caps: all-small-caps` instead of all caps.
+7. **Curly quotes** — Always use curly quotes and apostrophes (`“ ” ’`), never straight ones.
+8. **Middle truncation** — For file names, truncate in the middle so the extension stays visible: `.name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap }` and `.ext { flex-shrink: 0 }`.
+9. **Auto hyphenation** — For narrow columns: `hyphens: auto` with `lang="en"` on `<html>`.
+10. **Line-clamped titles** — Cap card titles at two lines: `display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden`.
+
+---
+
+### Visual Styles, Textures, Footers & Motion
+
+#### 20 Things to Make Your Website Look Less AI-Made
+
+> Source: [`@hugomxnning`](https://www.instagram.com/hugomxnning/)
+
+1. Grainy gradients
+2. Pixel gradients
+3. Mesh gradients
+4. Dithered images
+5. Halftone
+6. Paper texture
+7. Fluted glass
+8. Blur-in text
+9. Text scramble
+10. Word-by-word reveal
+11. Parallax hero
+12. Stacking scroll cards
+13. Page transitions
+14. Logo marquee
+15. Spotlight cursor
+16. Custom cursor
+17. Fade-out logo footer
+18. Click sounds
+19. Hover sounds
+20. Toggle sounds
+
+#### 22 Backgrounds to Make Designs Less Flat
+
+> Source: [`@charles.unemployed`](https://www.instagram.com/p/DffEWqKhKWo/)
+
+1. Felt texture
+2. Fluted glass
+3. Thermal gradients
+4. Water ripples
+5. Speckled graphite
+6. Single-hue landscapes
+7. Blueprint grids
+8. Halftone
+9. Grainy gradients
+10. Grass texture
+11. Dithered images
+12. Paper texture
+13. Contour lines
+14. Cloud sky
+15. Pixel mosaics
+16. Lens distortion
+17. Stippled gradients
+18. Square-dot grids
+19. Blurred photos
+20. Iridescent shapes
+21. Impressionist paintings
+22. ASCII and pixels
+
+#### 7 Visual Design Styles
+
+> Source: [`@niki.aroca`](https://www.instagram.com/p/Df5FLGEIctM/)
+
+1. **Topographic lines** — Dark topographic contour lines and 3D map UI.
+2. **Refracted glass** — Ribbed/refracted glass distortion overlays.
+3. **Grass texture** — Lush mossy/grassy nature textures blended into landing page heroes.
+4. **Thermal gradients** — Vivid heat-map/thermographic gradients for web backgrounds.
+5. **Blueprint grids** — Technical white-on-blue blueprint wireframe layouts.
+6. **Water ripples** — Caustic water ripple textures and liquid glass typography.
+7. **Particle designs** — Dot-matrix/particle-cloud 3D silhouettes for minimalist heroes.
+
+#### 8 Footers Worth Scrolling For
+
+> Source: [`@charles.unemployed`](https://www.instagram.com/charles.unemployed/) _(IB: Yasir Noori)_
+
+1. Line and wash
+2. Long exposure
+3. Mega footer
+4. Accent color
+5. Pen and ink
+6. Blue hour
+7. Engraving
+8. Film grain
+
+#### 7 Page Transitions That Don't Feel Like AI Slop
+
+> Source: [`@kopp`](https://www.instagram.com/kopp/)
+
+1. **Bending images** — The next page slides up from underneath, and text and images come in with a choreography.
+2. **Blue scribble** — A big blue line scribbles over the whole screen, and as it scribbles out, it reveals the next page.
+3. **Clip reveal** — The old page moves up, and the new one opens out of a small box until it fills the whole screen.
+4. **Fade and sweep** — The old page fades out, a soft dark gradient sweeps over the screen, and the new page fades in.
+5. **Color stack** — The old page moves down, shrinks, and fades out while the new one comes in from the bottom.
+6. **Diagonal clip reveal** — Diagonal clip effect with a blur on the title as the new page comes in.
+7. **Logo cover** — A cover comes up from the bottom with a logo animation, revealing the new page underneath.
+
+#### 15 Ways to Make Your Launch Look Expensive
+
+> Source: [`@wevimotion`](https://www.instagram.com/wevimotion/)
+
+1. Switch on
+2. Platform roll
+3. Screen bloom
+4. Tagline build
+5. Panel rack
+6. Platform reveal
+7. Drop into place
+8. Scroll select
+9. Logo glint
+10. Sweep & reveal
+11. Screen stack
+12. Aura pill
+13. Focus sweep
+14. Paper feed
+15. Deck flip
+
+---
+
+### 3-Color Website Palettes ("2 Quiet + 1 Loud")
+
+| Creator | Base 1 | Base 2 | Loud Accent |
+|---|---|---|---|
+| [`@diego.a.does`](https://www.instagram.com/p/Dfc-Q-0yy0W/) | Cream `#F3EEE3` | Ink Black `#111111` | Burnt Orange `#D9541E` |
+| [`@diego.a.does`](https://www.instagram.com/p/Dfc-Q-0yy0W/) | Navy `#0F1B3D` | White `#FFFFFF` | Hot Pink `#FF3D8B` |
+| [`@diego.a.does`](https://www.instagram.com/p/Dfc-Q-0yy0W/) | Charcoal `#1E1E1C` | Sand `#D8CBB3` | Electric Blue `#2F6BFF` |
+| [`@thedzianis`](https://www.instagram.com/p/DfUvC-GhLSI/) | Electric Blue `#1846FF` | Soft Lavender `#B8B8FF` | Acid Green `#39FF14` |
+| [`@thedzianis`](https://www.instagram.com/p/DfUvC-GhLSI/) | Indigo `#582EFF` | Mint `#52FFA5` | Light Blue `#38B4FF` |
+| [`@thedzianis`](https://www.instagram.com/p/DfUvC-GhLSI/) | Sky Blue `#005BDB` | TV Orange `#FF8A2A` | Sunset Pink `#FF7A95` |
+| [`@luiginunesbiz`](https://www.instagram.com/p/DfQiYCBMdDN/) | Abyss Green `#00211E` | Pure White `#FFFFFF` | Electric Lime `#D5FB09` |
+| [`@luiginunesbiz`](https://www.instagram.com/p/DfQiYCBMdDN/) | Deep Black `#000002` | Bright White `#FEFEFE` | Sakura Pink ~`#FA0980` |
+| [`@niki.aroca` (1)](https://www.instagram.com/p/DfKxflroHj3/) | Mandarin Orange `#FD550A` | Forest Green `#015D47` | Crest Yellow `#E0F354` |
+| [`@niki.aroca` (1)](https://www.instagram.com/p/DfKxflroHj3/) | Onyx Black `#01010D` | Electric Indigo `#6331FB` | Tropical Mint `#88F8C0` |
+| [`@niki.aroca` (1)](https://www.instagram.com/p/DfKxflroHj3/) | Seal Blue `#DBF2FC` | Navy Blue `#072D59` | Crimson Pink `#FD6E88` |
+| [`@pierredelcourr`](https://www.instagram.com/p/DfQL7QTzb23/) | Crimson Red `#E13A26` | Deep Red `#831613` | Baby Yellow `#FEED65` |
+| [`@pierredelcourr`](https://www.instagram.com/p/DfQL7QTzb23/) | Sky Blue `#0593C6` | White `#FCFFFF` | Hot Pink `#D83995` |
+| [`@pierredelcourr`](https://www.instagram.com/p/DfQL7QTzb23/) | Cobalt Black `#010102` | Lavender Violet `#AD96F1` | Tropical Lime `#58F6B1` |
+| [`@niki.aroca` (2)](https://www.instagram.com/p/DfQKpXNoQwW/) | Red Orange `#F42902` | Snowy White `#FDFDFF` | Yellow Punk `#83FD80` |
+
+---
+
+### Freepik Search Keywords
+
+> Source: [`@aliozcreative`](https://www.instagram.com/p/DE2h1F9gCpQ/)
+
+1. `Lines Bg` — Wavy contour line backgrounds
+2. `Streetwear Graphic` — Edgy/punk doodle vector graphics
+3. `Camouflage Pattern` — Camo texture patterns
+4. `Grainy Bg` — Textured noise/grain gradient backgrounds
+5. `Holographic Bg` — Iridescent holographic backgrounds
+
+---
+
+### Copywriting & Prompting Tips
+
+#### Replace "And" with "But" & "Therefore" (South Park Writers' Room Rule)
+
+> Source: [`@ngopypaste`](https://www.instagram.com/ngopypaste/)
+
+- Flat copy connects ideas with **"dan"** (_and_) — feels forced and predictable.
+- Replace with **"tapi"** (_but_) and **"makanya"** (_therefore_) to inject conflict and momentum so readers finish the piece.
+
+#### "Delusional" Prompts for Claude Code
+
+> Source: [`@hassan.builds_`](https://www.instagram.com/hassan.builds_/) · Original X post by `@poteto` (Lauren Tan)
+
+Ambitious prompt patterns to push coding agents further:
+
+- _"Make this 100x faster"_
+- _"Delete half the codebase without breaking anything"_
+- _"Turn every bug we've ever fixed into a property test"_
+- _"Find all implicit invariants, formally prove them or find counterexamples"_
+
+---
+
+### AI SEO, Citations & Backlinks
+
+#### AI SEO 11-Point Checklist
+
+> Source: [`@ryandoesaiseo`](https://www.instagram.com/ryandoesaiseo/) — _Score yourself 1 point for each concept you can explain without opening ChatGPT._
+
+1. Query fan-outs
+2. Schema optimization (JSON-LD structured data for machines)
+3. OBLs (outbound links)
+4. Entity stacking
+5. Non-branded mentions
+6. Citation seed sites
+7. Semantic content networks
+8. Passage optimization
+9. Semantic triples
+10. Third-party listicles
+11. Press syndication
+
+#### Content Formats Most Cited in AI Answers
+
+> Source: [`@jayschwedelson`](https://www.instagram.com/jayschwedelson/)
+
+| # | Content Format | Citation Share | Relative Citation Rate |
+|---|---|---|---|
+| 1 | Best-of / Listicle | 32% | **3x** more often |
+| 2 | How-to Guide | 14% | **2.7x** more often |
+| 3 | Original Research / Data Study | 12% | **2.6x** more often |
+| 4 | Statistical Roundup | 9% | **2.3x** more often |
+| 5 | Comparison / vs. Content | 8% | **2.2x** more often |
+| 6 | Step-by-step Tutorial | 7% | **2.1x** more often |
+| 7 | Checklist | 5% | **1.9x** more often |
+| 8 | Case Study | 4% | **1.8x** more often |
+| 9 | Template / Framework | 4% | **1.7x** more often |
+| 10 | FAQ | 3% | **1.6x** more often |
+
+#### Free Backlink Sources & SEO Guides
+
+- **Review sites (high DR)** ([IG `@davi.d_roberts`](https://www.instagram.com/p/DfzxqPxiKL8/)):
+  - **[clutch.co](https://clutch.co)** — DR 91
+  - **[sitejabber.com](https://www.sitejabber.com)** — DR 81
+- **Creator platforms (high DR)** ([IG `@davi.d_roberts`](https://www.instagram.com/p/DfzxqPxiKL8/)):
+  - **[medium.com](https://medium.com)** — DR 94
+  - **[substack.com](https://substack.com)** — DR 94
+- **Startup news (high DR)** ([IG `@davi.d_roberts`](https://www.instagram.com/p/DfzxqPxiKL8/)):
+  - **[geekwire.com](https://www.geekwire.com)** — DR 86
+  - **[builtin.com](https://builtin.com)** — DR 86
+- **Free Do-Follow Backlinks List (Medium)** — [`@edward.builds`](https://www.instagram.com/p/DeNvscyPd5b/) (tip: feed the list into Claude to discover more)
+- **#1 on Google in 38 Minutes** — [`@ericosiu`](https://www.instagram.com/p/DfiJNI3iD6c/) (workflow: research the query, record a real founder conversation, publish a POV-rich article on LinkedIn)
+
+### Instagram Sources (Creators & Posts)
+
+- **[IG Post (Dhb5nD0srsk)](https://www.instagram.com/p/Dhb5nD0srsk/)** — `@jakub_ambroziak_sound` (game sound design tools: REAPER, SONNISS GDC Library, Vital)
+- **[@jakub_ambroziak_sound](https://www.instagram.com/jakub_ambroziak_sound/)** — game audio tools & Sample Kingdom
+- **[@artem.novitckii](https://www.instagram.com/artem.novitckii/)** — AI diagram/animation skills (`teardown`, `anatomy`, `factory-skill`, `tinycharts`, `SeeCode`, `anima`) & Claude SFX stack (`openverse`, `earshot`, `Clipwing/skills`)
+- **[@sahni.ai](https://www.instagram.com/sahni.ai/)** — 10 open-source animation tools (Manim, Friction, OpenToonz, FreeMoCap, Motion Canvas, Synfig, Natron, Effekseer, Theatre.js, Pencil2D)
+- **[@hugomxnning](https://www.instagram.com/hugomxnning/)** — 20 things to make sites look less AI-made, UI SFX libraries, and web inspiration roundups
+- **[@anaav.y](https://www.instagram.com/anaav.y/)** — EasyUI, Motion-Primitives, PaceUI
+- **[@bowskiverse](https://www.instagram.com/bowskiverse/)** — 5 websites for free 3D assets (Poly Haven, Sketchfab, BlenderKit, Quaternius, ambientCG)
+- **[@artby.arpita_](https://www.instagram.com/artby.arpita_/)** — 5 websites for 3D artists (Agora Community, Poly Haven, Mixamo, Sketchfab, ArtStation)
+- **[@godwin.d2](https://www.instagram.com/godwin.d2/)** — `icons-d2` (`icons.d2studio.dev`)
+- **[@brasen.designs](https://www.instagram.com/brasen.designs/)** — Good / Better / Best comparisons (fonts, UI refs, landing pages, colors)
+- **[@charles.unemployed](https://www.instagram.com/charles.unemployed/)** — 20 Design Laws for Claude & 8 Footers Worth Scrolling For
+- **[@designbyshiv_](https://www.instagram.com/designbyshiv_/)** — 10 free Framer portfolio templates
+- **[@juli_fella](https://www.instagram.com/juli_fella/)** — Annimate (GSAP animation library)
+- **[@kopp](https://www.instagram.com/kopp/)** — 7 page transitions
+- **[@wevimotion](https://www.instagram.com/wevimotion/)** — 15 launch video motion presets
+- **[@itswylvo](https://www.instagram.com/itswylvo/)** — "Hello, world" motion design spec ad
+- **[@mgulifes](https://www.instagram.com/mgulifes/)** — `mgulifes.com` (scenes, SFX, FX presets)
+- **[@aartstock](https://www.instagram.com/aartstock/)** — GetGradients
+- **[@sanjaycodingchamp](https://www.instagram.com/sanjaycodingchamp/)** — Inspicado
+- **[@archieauburn](https://www.instagram.com/archieauburn/)** — Polyfork
+- **[@tiedtke.studio](https://www.instagram.com/tiedtke.studio/)** — `toyxyz_RGBMocap`
+- **[@animaticahq](https://www.instagram.com/animaticahq/)** — Marionette (Blender posing add-on)
+- **[@asharasjad](https://www.instagram.com/asharasjad/)** — `anomalyco/bloodshot`
+- **[@index.opensource](https://www.instagram.com/index.opensource/)** — `fogleman/ln` + `vpype`, `nv-tlabs/kimodo`
+- **[@githubsignals](https://www.instagram.com/githubsignals/)** — Inkline Town (`sandromaglione/inkline-town`)
+- **[@gitfinds.dev](https://www.instagram.com/gitfinds.dev/)** — `Leonxlnx/cinetic`
+- **[@gittrend.io](https://www.instagram.com/gittrend.io/)** — Human Review (`petergyang/human-review`)
+- **[@leonyxai](https://www.instagram.com/leonyxai/)** — Cinetic v3
+- **[@betterstackhq](https://www.instagram.com/betterstackhq/)** — KittenTTS 2
+- **[@onebyte.tech](https://www.instagram.com/onebyte.tech/)** — STRADA — Passo Sera (VibeGamer)
+- **[@situsinn](https://www.instagram.com/situsinn/)** — Papermau
+- **[@ngopypaste](https://www.instagram.com/ngopypaste/)** — copywriting tips ("Tapi" & "Makanya")
+- **[@ryandoesaiseo](https://www.instagram.com/ryandoesaiseo/)** — AI SEO 11-point checklist
+- **[@jayschwedelson](https://www.instagram.com/jayschwedelson/)** — content formats most cited in AI answers
+- **[@hassan.builds_](https://www.instagram.com/hassan.builds_/)** — "delusional" prompts for Claude Code
+- **[IG Post (Dc5tqJxkmNz)](https://www.instagram.com/p/Dc5tqJxkmNz/)** — `@kalypsodesigns` (self-hosted tools: Kan, Wapy, Keeper, Ackee, TRIP)
+- **[IG Post (DciyhdEEliw)](https://www.instagram.com/p/DciyhdEEliw/)** — `@kalypsodesigns` (open-source macOS apps: Ora Browser, Recordly, Snapzy, Ship Studio, Maccy)
+- **[IG Post (DcCaCKFEuQK)](https://www.instagram.com/p/DcCaCKFEuQK/)** — `@dewakoding` (open-source alternatives: Penpot, AppFlowy, Nextcloud, Plane, Zulip)
+- **[IG Post (DGSdxBZR3QD)](https://www.instagram.com/p/DGSdxBZR3QD/)** — `@kalypsodesigns` (sites for designers: Cool Shapes, Phase, Liquid Paper, Hey Design Systems, Appshots)
+- **[IG Post (DFmo2jquB6V)](https://www.instagram.com/p/DFmo2jquB6V/)** — `@kalypsodesigns` (free pattern resources: Durves, Sinwaver, MagicPattern, Patternico, Basic Pattern Repository)
+- **[IG Post (DDeM0BGzM_a)](https://www.instagram.com/p/DDeM0BGzM_a/)** — `@kalypsodesigns` (sites for designers: Cursor, Logobook, typefaces.today, unDraw, Growth.Design)
+- **[IG Post (DGArRByNaml)](https://www.instagram.com/p/DGArRByNaml/)** — `@uiuxdailytips` / `@ui.aida` (design inspiration: App Motion, Mobbin, Dark Design, Motion.ed, A/B Test)
+- **[IG Post (DfUUoJzSmlf)](https://www.instagram.com/p/DfUUoJzSmlf/)** — `@gemaantikahr` (`wheresryan22/anatomy`)
+
+<sub>[↑ Back to top](#table-of-contents)</sub>
 
 ---
 
 ## 🧑‍💻 Freelance & Productivity
 
+> Freelance marketplaces and visual collaboration/diagramming tools.
+
 ### Freelance Platforms
 
-- https://www.peopleperhour.com
-- https://comeup.com/en
-- https://www.ifyoucouldjobs.com
-- https://workingnotworking.com
+- **[peopleperhour.com](https://www.peopleperhour.com)** — Get any project done on PeoplePerHour - the #1 freelancing community.
+- **[comeup.com/en](https://comeup.com/en)** — Discover thousands of professional services for all your projects. Over 1 million orders completed. Grow your business with ComeUp.
+- **[ifyoucouldjobs.com](https://www.ifyoucouldjobs.com)**
+- **[workingnotworking.com](https://workingnotworking.com)** — AI Art & Design Branding & Identity Design Fashion Design Illustration & Art Image Editing & Retouching Interior Design Social Media Design...
 
 ### Productivity & Collaboration
 
-- Notion
-- https://milanote.com/ — more flexible
-- https://excalidraw.com/ — drawing
-- https://plantuml.com/
+- **[notion.so](https://www.notion.so/)** — Connected workspace for docs, wikis, notes, and projects
+- **[milanote.com](https://milanote.com/)** — more flexible
+- **[excalidraw.com](https://excalidraw.com/)** — drawing
+- **[plantuml.com](https://plantuml.com/)** — Easily create beautiful UML Diagrams from simple textual description.
+
+<sub>[↑ Back to top](#table-of-contents)</sub>
 
 ---
 
 ## 🔌 Hardware & Misc
 
+> Electronics simulators, creative coding & browser games, media/streaming directories, and misc utilities.
+
 ### Microcontroller / Arduino / ESP Playground
 
-- https://wokwi.com
-- https://www.tinkercad.com
+- **[wokwi.com](https://wokwi.com)** — IoT and Embedded System Simulator: ESP32, STM32, Arduino, Raspberry Pi Pico, displays, sensors, motors and WiFi simulation.
+- **[tinkercad.com](https://www.tinkercad.com)** — Tinkercad is a free, easy-to-use app for 3D design, electronics, and coding.
+- **[withdiode.com](https://withdiode.com)** — build, program, and simulate electronics/circuits in the browser *(comments note site may be down)* ([IG](https://www.instagram.com/p/DXPpaVEO64K/))
+
+### Fun, Creative Coding & Games
+
+- **[recomplauncher.com](https://recomplauncher.com)** — unified PC launcher for 200+ native PC recompilation ports of console games ([IG 1](https://www.instagram.com/p/DfN8DSGz9BD/), [IG 2](https://www.instagram.com/p/DfWlJp8Pya0/))
+- **[david.li](https://david.li)** — portfolio of interactive WebGL/creative coding experiments (Blob Opera, Elastic Man, Fluid Paint)
+- **[artsandculture.google.com](https://artsandculture.google.com/experiment/blob-opera/AAHWrq360NcGbw?hl=en&cp=e30.)** — ML-powered interactive opera song maker by David Li & Google Arts & Culture
+- **[artsandculture.google.com](https://artsandculture.google.com/?hl=en)** — Google Arts & Culture interactive art, museums, and experiments
+- **[gesture-synth-weld.vercel.app](https://gesture-synth-weld.vercel.app)** — web-based gesture-controlled music synthesizer via hand tracking ([IG](https://www.instagram.com/p/DbCPZ1TN-RB/))
+- **[onlineomnichord.com](https://onlineomnichord.com)** — browser-based virtual Omnichord synthesizer ([IG](https://www.instagram.com/p/DVJDm3AEpm0/))
+- **[oskarstalberg.com](https://oskarstalberg.com)** — Townscaper interactive procedural town-building toy ([IG](https://www.instagram.com/p/DSPoZ0vDLuk/))
+- **[zty.pe](https://zty.pe)** — space-shooter browser typing game ([IG](https://www.instagram.com/p/DT04u9zidL7/))
+- **[thetoymaker.com/2Toys.html](https://thetoymaker.com/2Toys.html)** — free printable DIY paper craft toys ([IG](https://www.instagram.com/p/DT04u9zidL7/))
+- **[edinburghzoo.org.uk](https://edinburghzoo.org.uk)** — searchable online directory of animals and zoo info ([IG](https://www.instagram.com/p/DUfDepEE-Ob/))
+
+### Media, Books & Streaming
+
+- **[manybooks.net](https://manybooks.net)** — free online digital library of ebooks ([IG](https://www.instagram.com/p/DUfDepEE-Ob/))
+- **[nuvio.tv](https://nuvio.tv/#get)** — free open-source cross-platform media player (phone, desktop, TV)
+- **[fmhy.net/video](https://fmhy.net/video)** — curated wiki directory of free streaming sites, aggregators, and apps
+- **[streamex.net](https://streamex.net)** — free streaming site for movies, TV shows, anime, and manga ([IG 1](https://www.instagram.com/p/DUfDepEE-Ob/), [IG 2](https://www.instagram.com/p/DT04u9zidL7/))
+- **[framextv.app](https://framextv.app)** — installable PWA streaming site for movies, TV, anime, and watch parties
+- **[popcornmovies.st](https://popcornmovies.st)** — streaming site for movies, TV shows, and anime
 
 ### Other
 
-- https://nanoreview.net/ — compare CPUs, processors, laptops, and more
+- **[nanoreview.net](https://nanoreview.net/)** — compare CPUs, processors, laptops, and more
+- **[sandromaglione/inkline-town](https://github.com/sandromaglione/inkline-town)** — open-source browser town-builder simulation rendered as live 3D ink line art (zero sprites)
+- **[vibegamer.io](https://vibegamer.io/game/strada-passo-sera)** — browser-based 3D scenic mountain driving game
+- **[papermau.blogspot.com](https://papermau.blogspot.com)** — free printable papercraft templates and DIY paper model blog
+
+<sub>[↑ Back to top](#table-of-contents)</sub>
