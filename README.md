@@ -34,6 +34,7 @@ Quick navigation to every category and its sub-sections:
 - **[uiball.com/ldrs](https://uiball.com/ldrs)** — Free, open-source loading animations. Available as copy/paste HTML or drop-in web components. Compatible with every modern framework.
 - **[react-spectrum.adobe.com/react-aria](https://react-spectrum.adobe.com/react-aria)**
 - **[intentui.com](https://intentui.com)** — Copy and paste accessible React components built on React Aria and Tailwind CSS. 87+ production-ready components for Next.js and Laravel.
+- **[gradient.rowoorks.com](https://gradient.rowoorks.com)** — Rowoorks Gradient: 1,000+ free 5K/8K gradient images, 60 animated 4K loops, and a shader tool for moving gradients ([Threads `@rheonwahyu`](https://www.threads.com/@rheonwahyu/post/Dhf6hwxn_mI))
 
 <sub>[↑ Back to top](#table-of-contents)</sub>
 
@@ -274,10 +275,10 @@ Quick navigation to every category and its sub-sections:
 ### Illustrations
 
 - **[manypixels.co/gallery](https://www.manypixels.co/gallery)** — Browse and download free illustrations and clip art from the ManyPixels gallery. Free to use for personal and commercial projects.
-- **[absurd.design](https://absurd.design)** ✨ — Absurd.Design offers hand-drawn, expressive illustrations – created for brands and creators who value authenticity, imagination, and human...
-- **[drawkit.com](https://www.drawkit.com/#browse-now-button)** ✨ — Free and premium vector SVG illustrations for you to use on your next project, no attribution required!
+- **[absurd.design](https://absurd.design)** — Absurd.Design offers hand-drawn, expressive illustrations – created for brands and creators who value authenticity, imagination, and human...
+- **[drawkit.com](https://www.drawkit.com/#browse-now-button)** — Free and premium vector SVG illustrations for you to use on your next project, no attribution required!
 - **[iradesign.io](https://iradesign.io)** — Build your own amazing illustrations.
-- **[icons8.com/illustrations](https://icons8.com/illustrations)** ✨
+- **[icons8.com/illustrations](https://icons8.com/illustrations)**
 - **[popsy.co/illustrations](https://popsy.co/illustrations)**
 - **[lapa.ninja](https://www.lapa.ninja/blog/free-illustrations-library-for-your-project)**
 - **[superdevresources.com/3d-illustrations-free](https://superdevresources.com/3d-illustrations-free)** — 16 Free 3D Illustration Sets for Web and App Design - Super Dev Resources
@@ -339,7 +340,7 @@ Quick navigation to every category and its sub-sections:
 
 - **[csshero.org/mesher](https://www.csshero.org/mesher)** — gradient CSS generator
 - **[patternpad.com](https://patternpad.com)** — PatternPad offers unlimited unique pattern designs that fit your style.
-- **[app.haikei.app](https://app.haikei.app)** 🌟 — A web-based design tool to generate unique SVG design assets for websites, social media, blog posts, desktop and mobile wallpapers...
+- **[app.haikei.app](https://app.haikei.app)** — A web-based design tool to generate unique SVG design assets for websites, social media, blog posts, desktop and mobile wallpapers...
 - **[bgjar.com](https://bgjar.com)** — Free svg background generator for your websites, blogs and app.
 - **[coolbackgrounds.io](https://coolbackgrounds.io)** — Explore a beautifully curated selection of cool backgrounds that you can add to blogs, websites, or as desktop and phone wallpapers.
 - **[meshgradient.in](https://meshgradient.in)** — Generate beautiful and colorful mesh gradients — Download Mesh Gradients PNG — Export mesh gradients PNG
@@ -365,9 +366,9 @@ Quick navigation to every category and its sub-sections:
 
 ### Loaders
 
-- **[cssloaders.github.io](https://cssloaders.github.io)** 🌟 — CSS Loader is a collection of different types of loaders, spinners and their source code.
-- **[whirl.netlify.app](https://whirl.netlify.app)** 🌟 — Whirl: CSS loading animations with minimal effort!
-- **[uiball.com/ldrs](https://uiball.com/ldrs)** 🌟 — Free, open-source loading animations. Available as copy/paste HTML or drop-in web components. Compatible with every modern framework.
+- **[cssloaders.github.io](https://cssloaders.github.io)** — CSS Loader is a collection of different types of loaders, spinners and their source code.
+- **[whirl.netlify.app](https://whirl.netlify.app)** — Whirl: CSS loading animations with minimal effort!
+- **[uiball.com/ldrs](https://uiball.com/ldrs)** — Free, open-source loading animations. Available as copy/paste HTML or drop-in web components. Compatible with every modern framework.
 - **[loading.io](https://loading.io)**
 - **[cssportal.com/css-loader-generator](https://www.cssportal.com/css-loader-generator)**
 - **[codepen.io](https://codepen.io/vank0/pen/mrRwLg)**
@@ -630,9 +631,9 @@ Quick navigation to every category and its sub-sections:
 
 ### UI Component Libraries
 
-- **[react-spectrum.adobe.com/react-aria](https://react-spectrum.adobe.com/react-aria)** 🌟
+- **[react-spectrum.adobe.com/react-aria](https://react-spectrum.adobe.com/react-aria)**
 - **[atlassian.design](https://atlassian.design/components/select/examples)** — Select allows users to make a single selection or multiple selections from a list of options.
-- **[intentui.com](https://intentui.com)** 🌟 — Copy and paste accessible React components built on React Aria and Tailwind CSS. 87+ production-ready components for Next.js and Laravel.
+- **[intentui.com](https://intentui.com)** — Copy and paste accessible React components built on React Aria and Tailwind CSS. 87+ production-ready components for Next.js and Laravel.
 - **[ui.aceternity.com](https://ui.aceternity.com)** — Aceternity UI is a React component library with 200+ copy-paste components, blocks, and landing page templates built with Tailwind CSS and...
 - **[ui.shadcn.com](https://ui.shadcn.com)** — Composable, accessible components with thoughtful defaults.
 - **[nextui.org](https://nextui.org)** — Open-source components for React and React Native, premium templates, and agents that work inside your product.
@@ -676,8 +677,8 @@ Quick navigation to every category and its sub-sections:
 ### React
 
 - **[reactbits.dev](https://reactbits.dev)** — Free, open source React components for animated text, backgrounds, interactive cards and micro interactions.
-- **[react-spectrum.adobe.com/react-aria](https://react-spectrum.adobe.com/react-aria)** 🌟
-- **[intentui.com](https://intentui.com)** 🌟 — Copy and paste accessible React components built on React Aria and Tailwind CSS. 87+ production-ready components for Next.js and Laravel.
+- **[react-spectrum.adobe.com/react-aria](https://react-spectrum.adobe.com/react-aria)**
+- **[intentui.com](https://intentui.com)** — Copy and paste accessible React components built on React Aria and Tailwind CSS. 87+ production-ready components for Next.js and Laravel.
 - **[tanstack.com](https://tanstack.com)** — Query, Router, Table, Form, Start
 - **[ui.shadcn.com](https://ui.shadcn.com)** — Composable, accessible components with thoughtful defaults.
 
