@@ -356,6 +356,7 @@ Quick navigation to every category and its sub-sections:
 - **[mazeletter.xyz](http://mazeletter.xyz)** — Build zigzagging hedges, calligraphic ribbons, art deco facades and impossible staircases with this collection of infinitely tiling pattern...
 - **[liquid.paper.design](https://liquid.paper.design)**
 - **[spacetypegenerator.com](https://spacetypegenerator.com)** — SPACE TYPE GENERATOR
+- **[gradient.rowoorks.com](https://gradient.rowoorks.com)** — Rowoorks Gradient: 1,000+ free 5K/8K gradient images and 60 animated 4K loops, plus a shader tool that generates moving gradients from a single line of code. No credit required (just don't resell the files as microstock); optional "Buy me a coffee" support ([Threads `@rheonwahyu`](https://www.threads.com/@rheonwahyu/post/Dhf6hwxn_mI))
 - **[getgradients.com](https://getgradients.com)** — free web-based generator for custom animated gradients, blur, and texture effects
 - **[backgrounds.supply](https://backgrounds.supply)** — free aesthetic backgrounds, gradients, AI art, and 4K video assets for websites
 - Gradient Lab — background and gradient assets (no URL shown)
