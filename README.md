@@ -105,6 +105,9 @@ Quick navigation to every category and its sub-sections:
 
 ### Designer Tools & Helpers
 
+- **[outclass.design](https://outclass.design)** — design resources ([Threads `@aadarshhx8`](https://www.threads.com/@aadarshhx8/post/Dhjw3l2it1j))
+- **[studio.outclass.design](https://studio.outclass.design)** — design templates ([Threads `@aadarshhx8`](https://www.threads.com/@aadarshhx8/post/Dhjw3l2it1j))
+- **[aceternity.com](https://aceternity.com)** — animation components ([Threads `@aadarshhx8`](https://www.threads.com/@aadarshhx8/post/Dhjw3l2it1j))
 - **[pixcap.com](https://pixcap.com)**
 - **[shortcuts.design](https://shortcuts.design)** — Shortcuts.design is the ultimate shortcut reference for designers.
 - **[dirtylinestudio.com/freebies](https://dirtylinestudio.com/freebies)**
@@ -192,6 +195,7 @@ Quick navigation to every category and its sub-sections:
 - **[canva.com](https://www.canva.com)**
 - **[photopea.com](https://www.photopea.com)** — Photopea Online Photo Editor lets you edit photos, apply effects, filters, add text, crop or resize pictures.
 - **[frame0.app](https://frame0.app)** — wireframe/sketch
+- **[bleed.build](https://bleed.build/)** — Free, open-source design tool in your browser: layout, photo editing, live shaders, and code on one canvas. No account needed.
 
 ### Figma Plugins
 
@@ -271,6 +275,7 @@ Quick navigation to every category and its sub-sections:
 - **[yesicon.app](https://yesicon.app)** — unified icon search
 - **[iconly.design](https://iconly.design)** — app icon inspiration
 - **[icons.d2studio.dev](http://icons.d2studio.dev)** — open-source icon hub with 14,263 copyable SVG icons (Vadivam, Sticker, Solar, Pixelarticons) and an MCP server
+- **[icongraphik.com](http://icongraphik.com)** — 12,633 illustrations, 2,882 icons, 1,000+ 3D objects, 3,240 ready-made UI states, 9 languages; 2,700 icons are free ([Threads `@nazmijavier`](https://www.threads.com/@nazmijavier/post/DhhwhakAItn))
 
 ### Illustrations
 
@@ -1606,6 +1611,12 @@ Ambitious prompt patterns to push coding agents further:
 
 ### Fun, Creative Coding & Games
 
+- **[imperatoranton.itch.io/minus-34](https://imperatoranton.itch.io/minus-34)** — −34° Endless Rally: browser rally game asking how far you can get in an endless rally
+- **[vmasdani.my.id/touring-fun](https://vmasdani.my.id/touring-fun)** — Touring Fun: Indonesian 3D browser game (Three.js, village road / `jalan-desa`)
+- **[sarpatrol.pages.dev](https://sarpatrol.pages.dev)** — SAR Patrol: Misi Samudra — 3D ocean rescue browser game with practice/free-roam mode ([Threads `@rafidnsy`](https://www.threads.com/@rafidnsy))
+- **[balapanpit.goblify.space](https://balapanpit.goblify.space/)** — Balapan Pit: free browser downhill bike racing across 8 Indonesian mountains, solo/bot or multiplayer up to 8 players
+- **[playfullthrottle.com](https://playfullthrottle.com)** — Full Throttle: realistic UE5 open-world street bike sim (garage customization, highway traffic, police chases, online multiplayer) — Early Access on itch.io ([Threads `@qu6ayyar`](https://www.threads.com/@qu6ayyar))
+- **[humpy2887.itch.io/slice-that-fish](https://humpy2887.itch.io/slice-that-fish)** — browser game: slice a dancing fish or play as one and dodge the chef
 - **[recomplauncher.com](https://recomplauncher.com)** — unified PC launcher for 200+ native PC recompilation ports of console games ([IG 1](https://www.instagram.com/p/DfN8DSGz9BD/), [IG 2](https://www.instagram.com/p/DfWlJp8Pya0/))
 - **[david.li](https://david.li)** — portfolio of interactive WebGL/creative coding experiments (Blob Opera, Elastic Man, Fluid Paint)
 - **[artsandculture.google.com](https://artsandculture.google.com/experiment/blob-opera/AAHWrq360NcGbw?hl=en&cp=e30.)** — ML-powered interactive opera song maker by David Li & Google Arts & Culture
