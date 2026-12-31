@@ -35,6 +35,8 @@ Quick navigation to every category and its sub-sections:
 - **[react-spectrum.adobe.com/react-aria](https://react-spectrum.adobe.com/react-aria)**
 - **[intentui.com](https://intentui.com)** — Copy and paste accessible React components built on React Aria and Tailwind CSS. 87+ production-ready components for Next.js and Laravel.
 - **[gradient.rowoorks.com](https://gradient.rowoorks.com)** — Rowoorks Gradient: 1,000+ free 5K/8K gradient images, 60 animated 4K loops, and a shader tool for moving gradients ([Threads `@rheonwahyu`](https://www.threads.com/@rheonwahyu/post/Dhf6hwxn_mI))
+- **[hugeicons.com](https://hugeicons.com)** — 66,000+ icons across 11 styles (Twotone, Duotone, Solid, Bulk, Stroke) and 59 categories; 6,000+ free Stroke Rounded icons (MIT), with SVG/PNG, React/Vue/Svelte/Flutter/Angular packages, and a Figma plugin
+- **[solar-icons.dev](https://solar-icons.dev)** — open-source Solar Icon Set (originally by [480 Design](https://github.com/480-Design/Solar-Icon-Set), CC BY 4.0) with 1,600+ base icons across 6 styles (Linear, Outline, Bold, Broken, Line Duotone, Bold Duotone), multi-framework packages (React, Vue, Svelte, Laravel Blade, Flutter), MCP, and Figma plugin
 
 <sub>[↑ Back to top](#table-of-contents)</sub>
 
@@ -276,6 +278,8 @@ Quick navigation to every category and its sub-sections:
 - **[iconly.design](https://iconly.design)** — app icon inspiration
 - **[icons.d2studio.dev](http://icons.d2studio.dev)** — open-source icon hub with 14,263 copyable SVG icons (Vadivam, Sticker, Solar, Pixelarticons) and an MCP server
 - **[icongraphik.com](http://icongraphik.com)** — 12,633 illustrations, 2,882 icons, 1,000+ 3D objects, 3,240 ready-made UI states, 9 languages; 2,700 icons are free ([Threads `@nazmijavier`](https://www.threads.com/@nazmijavier/post/DhhwhakAItn))
+- **[hugeicons.com](https://hugeicons.com)** — 66,000+ icons across 11 styles (Twotone, Duotone, Solid, Bulk, Stroke) and 59 categories; 6,000+ free Stroke Rounded icons (MIT), with SVG/PNG, React/Vue/Svelte/Flutter/Angular packages, and a Figma plugin
+- **[solar-icons.dev](https://solar-icons.dev)** — open-source Solar Icon Set (originally by [480 Design](https://github.com/480-Design/Solar-Icon-Set), CC BY 4.0) with 1,600+ base icons across 6 styles (Linear, Outline, Bold, Broken, Line Duotone, Bold Duotone), multi-framework packages (React, Vue, Svelte, Laravel Blade, Flutter), MCP, and Figma plugin
 
 ### Illustrations
 
@@ -543,6 +547,10 @@ Quick navigation to every category and its sub-sections:
 - **[Lora](https://fonts.google.com/specimen/Lora)** — Lora is a well-balanced contemporary serif with roots in calligraphy.
 - **[Spline Sans](https://fonts.google.com/specimen/Spline+Sans)** — Spline Sans is a grotesque sans serif typeface family, purpose-built for UI interfaces, checkout processes, and paragraphs of text.
 - **[Bricolage Grotesque](https://fonts.google.com/specimen/Bricolage+Grotesque)** — Bricolage Grotesque is a collage of lots of different things: historical sources, technical decisions and personal feelings.
+- **[Anton](https://fonts.google.com/specimen/Anton)** — Anton is a reworking of a traditional advertising sans serif typeface, reshaped as a bold display webfont (single weight: 400).
+- **[Oswald](https://fonts.google.com/specimen/Oswald)** — Oswald is a reworking of the classic 'Alternate Gothic' sans serif style, redrawn to fit digital screens (weights 200–700; Bold works well for headlines and bold text).
+- **[Roboto Condensed](https://fonts.google.com/specimen/Roboto+Condensed)** — Condensed variant of Roboto, a geometric sans-serif with friendly open curves (Black weight works well as a bold headline alternative).
+- **[Barlow Condensed](https://fonts.google.com/specimen/Barlow+Condensed)** — Slightly rounded, low-contrast condensed grotesk family inspired by California signage (ExtraBold works well for infographics).
 - **[JetBrains Mono](https://fonts.google.com/specimen/JetBrains+Mono)** — code
 - **[Geist Mono](https://fonts.google.com/specimen/Geist+Mono)** — code
 
@@ -575,6 +583,7 @@ Quick navigation to every category and its sub-sections:
 - **[compressor.io](https://compressor.io)** — compress images
 - **[microcopy.me](https://www.microcopy.me)** — Lorem Ipsum alternative
 - **[fogleman/ln](https://github.com/fogleman/ln)** — 3D line art engine that removes hidden lines and exports vector paths (pairs with `vpype` for pen plotting)
+- **[google/osv-scanner](https://github.com/google/osv-scanner)** — Google's open-source vulnerability scanner (Go, Apache-2.0) powered by [osv.dev](https://osv.dev); scans source code, lockfiles, and container images with call analysis, guided remediation (`fix`), license checks, CI/GitHub Actions integration, and offline mode ([Threads `@rami.krispin.ds`](https://www.threads.com/@rami.krispin.ds))
 
 ### Cheat Sheets
 
@@ -1146,6 +1155,11 @@ Quick navigation to every category and its sub-sections:
 
 ### AI Agent Skills & Open-Source Tools
 
+- **[anthropics/skills](https://github.com/anthropics/skills)** — Anthropic's official Agent Skills repository, including the `frontend-design` skill to avoid generic AI-looking UIs
+- **[Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill)** — frontend art-direction agent skill (`design-taste-frontend`) with reference imagery, anti-patterns, and browser-checking tools
+- **[pbakaus/impeccable](https://github.com/pbakaus/impeccable)** — frontend design skill by Paul Bakaus with UI detection rules and `/critique`, `/polish`, `/audit` commands
+- **[nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)** — UI/UX design-intelligence agent skill with a searchable local database of UI styles, color palettes, font pairings, and accessibility guidelines
+- **[emilkowalski/skills](https://github.com/emilkowalski/skills)** — design-engineering and micro-interaction skills by Emil Kowalski (animation discipline, motion reviews, and UI craft)
 - **[anomalyco/bloodshot](https://github.com/anomalyco/bloodshot)** — open-source, code-first film studio combining 3D modeling, physics, animation, editing, and sound mixing for AI coding agents
 - **[nv-tlabs/kimodo](https://github.com/nv-tlabs/kimodo)** — open-source kinematic motion diffusion model by NVIDIA (text-to-3D humanoid motion)
 - **[toyxyz/toyxyz_RGBMocap](https://github.com/toyxyz/toyxyz_RGBMocap)** — free local GPU AI tool turning ordinary video into 3D motion capture (FBX, BVH, Blender)
@@ -1613,6 +1627,7 @@ Ambitious prompt patterns to push coding agents further:
 
 ### Fun, Creative Coding & Games
 
+- **[uphill.id](https://uphill.id)** — Uphill: Simulator Naik Gunung: free browser mountain-climbing survival game by Lawustudio (Indonesia mountains from Andong to Semeru plus Mt. Fuji, multiplayer with voice chat) ([Kamus Game](https://kamusgame.id/game/uphill-simulator-naik-gunung), [Threads `@doewls`](https://www.threads.com/@doewls/post/Dhk5prEEtgE))
 - **[rave34.com](https://rave34.com)** — Rave34: free browser car drift game with 5 BMWs on snowy forest roads (detailed interiors, manual shifting, headlights, wipers, racing wheel support) ([IG `@bu_forza`](https://www.instagram.com/bu_forza/))
 - **[imperatoranton.itch.io/minus-34](https://imperatoranton.itch.io/minus-34)** — −34° Endless Rally: browser rally game asking how far you can get in an endless rally
 - **[vmasdani.my.id/touring-fun](https://vmasdani.my.id/touring-fun)** — Touring Fun: Indonesian 3D browser game (Three.js, village road / `jalan-desa`)
