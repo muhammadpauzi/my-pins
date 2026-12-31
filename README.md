@@ -7,16 +7,16 @@ A curated collection of resources, tools, and references for design and developm
 Quick navigation to every category and its sub-sections:
 
 - **[⭐ Favorites](#favorites)**
-- **[🎨 Design & UI/UX](#design-uiux)** — _Design Inspiration, Real Website Design Examples, Designer Tools & Helpers, Color Tools, UI Design Resources…_
-- **[🖼️ Assets](#assets)** — _General Resource Collections, Avatars, Logos, Icons, Illustrations…_
+- **[🎨 Design & UI/UX](#design-uiux)** — _Design Inspiration, Real Website Design Examples, Designer Tools & Helpers, Color Tools, UI Design Resources, Dashboard Templates (Free), WordPress Themes (Free), Email Templates (HTML), Design Web Apps, Figma Plugins, Mockups (Assets & Generators)_
+- **[🖼️ Assets](#assets)** — _General Resource Collections, Avatars, Logos, Icons, Illustrations, 3D & Isometric, SVGs, PNGs, Textures, Background Generators, Loaders, Animations, UI Sound Effects (SFX), Audio & Game Sound Design, Noise / Ambient Sound (Free), Stock Photos & Video (Free)_
 - **[🔤 Fonts & Typography](#fonts-typography)** — _Font Resources, Recommended UI Fonts, Google Fonts, Brutalism Fonts_
-- **[🛠️ Developer Tools](#developer-tools)** — _General Helpers, Cheat Sheets, CSS Helpers, Generators & Embeds, VS Code Extensions…_
+- **[🛠️ Developer Tools](#developer-tools)** — _General Helpers, Cheat Sheets, CSS Helpers, Generators & Embeds, VS Code Extensions, Online Playgrounds & Sandboxes, APIs, Mock Data & Testing_
 - **[⚛️ Frontend Libraries](#frontend-libraries)** — _UI Component Libraries, React, TailwindCSS & Plugins, AlpineJS, Page Builders_
-- **[🧩 JavaScript Libraries](#javascript-libraries)** — _Toasts, Notifications & Alerts, Tooltips, Smooth Scrolling, Sliders / Carousels, Lightboxes…_
+- **[🧩 JavaScript Libraries](#javascript-libraries)** — _Toasts, Notifications & Alerts, Tooltips, Smooth Scrolling, Sliders / Carousels, Lightboxes, Date Pickers, Data Tables, Select, File Upload, Charts, WYSIWYG Editors, Video & Audio Players, Misc_
 - **[🗄️ Backend & CMS](#backend-cms)** — _Headless CMS, Backend-as-a-Service / Databases, Deployment & Hosting, Analytics, Self-Hosted & Open-Source Apps_
-- **[💳 Services & APIs (Indonesia & Global)](#services-apis-indonesia-global)** — _Payment Gateway, WhatsApp Gateway, Top Up / PPOB, Shipping & Logistics, Email, SMS/OTP & Open Data…_
+- **[💳 Services & APIs (Indonesia & Global)](#services-apis-indonesia-global)** — _Payment Gateway, WhatsApp Gateway, Top Up / PPOB & Game Voucher APIs, Shipping & Logistics (Indonesia & Global), Email Transactional, SMS, OTP & Push, Indonesian Open Data & Utilities_
 - **[🤖 AI Tools](#ai-tools)** — _AI Platforms, AI Agent Skills & Open-Source Tools, AI-Generated Images (Free), AI-Generated Music (Free)_
-- **[📚 Learning & Reference](#learning-reference)** — _Learning Platforms, GraphQL Guides, Design Laws & CSS Hacks, Visual Styles & Motion, 3-Color Palettes, AI SEO & Backlinks…_
+- **[📚 Learning & Reference](#learning-reference)** — _Learning Platforms, GraphQL Guides, Design Laws, UI/UX & CSS Hacks, Visual Styles, Textures, Footers & Motion, 3-Color Website Palettes ("2 Quiet + 1 Loud"), Freepik Search Keywords, Copywriting & Prompting Tips, AI SEO, Citations & Backlinks, Instagram Sources (Creators & Posts)_
 - **[🧑‍💻 Freelance & Productivity](#freelance-productivity)** — _Freelance Platforms, Productivity & Collaboration_
 - **[🔌 Hardware & Misc](#hardware-misc)** — _Microcontroller / Arduino / ESP Playground, Fun, Creative Coding & Games, Media, Books & Streaming, Other_
 
@@ -279,6 +279,7 @@ Quick navigation to every category and its sub-sections:
 
 ### Illustrations
 
+- **[illos.dev](https://illos.dev)** — animated illustrations in 5 styles, plus templates, components, blocks, decks, and coding-agent skills; 112 free illustrations need no account
 - **[manypixels.co/gallery](https://www.manypixels.co/gallery)** — Browse and download free illustrations and clip art from the ManyPixels gallery. Free to use for personal and commercial projects.
 - **[absurd.design](https://absurd.design)** — Absurd.Design offers hand-drawn, expressive illustrations – created for brands and creators who value authenticity, imagination, and human...
 - **[drawkit.com](https://www.drawkit.com/#browse-now-button)** — Free and premium vector SVG illustrations for you to use on your next project, no attribution required!
@@ -636,6 +637,7 @@ Quick navigation to every category and its sub-sections:
 
 ### UI Component Libraries
 
+- **[templates.marksteyn.dev/components](https://templates.marksteyn.dev/components)** — interactive React components for websites and dashboards (inputs, menus, tables, and more) with free code examples
 - **[react-spectrum.adobe.com/react-aria](https://react-spectrum.adobe.com/react-aria)**
 - **[atlassian.design](https://atlassian.design/components/select/examples)** — Select allows users to make a single selection or multiple selections from a list of options.
 - **[intentui.com](https://intentui.com)** — Copy and paste accessible React components built on React Aria and Tailwind CSS. 87+ production-ready components for Next.js and Laravel.
@@ -1611,11 +1613,11 @@ Ambitious prompt patterns to push coding agents further:
 
 ### Fun, Creative Coding & Games
 
+- **[rave34.com](https://rave34.com)** — Rave34: free browser car drift game with 5 BMWs on snowy forest roads (detailed interiors, manual shifting, headlights, wipers, racing wheel support) ([IG `@bu_forza`](https://www.instagram.com/bu_forza/))
 - **[imperatoranton.itch.io/minus-34](https://imperatoranton.itch.io/minus-34)** — −34° Endless Rally: browser rally game asking how far you can get in an endless rally
 - **[vmasdani.my.id/touring-fun](https://vmasdani.my.id/touring-fun)** — Touring Fun: Indonesian 3D browser game (Three.js, village road / `jalan-desa`)
 - **[sarpatrol.pages.dev](https://sarpatrol.pages.dev)** — SAR Patrol: Misi Samudra — 3D ocean rescue browser game with practice/free-roam mode ([Threads `@rafidnsy`](https://www.threads.com/@rafidnsy))
 - **[balapanpit.goblify.space](https://balapanpit.goblify.space/)** — Balapan Pit: free browser downhill bike racing across 8 Indonesian mountains, solo/bot or multiplayer up to 8 players
-- **[playfullthrottle.com](https://playfullthrottle.com)** — Full Throttle: realistic UE5 open-world street bike sim (garage customization, highway traffic, police chases, online multiplayer) — Early Access on itch.io ([Threads `@qu6ayyar`](https://www.threads.com/@qu6ayyar))
 - **[humpy2887.itch.io/slice-that-fish](https://humpy2887.itch.io/slice-that-fish)** — browser game: slice a dancing fish or play as one and dodge the chef
 - **[recomplauncher.com](https://recomplauncher.com)** — unified PC launcher for 200+ native PC recompilation ports of console games ([IG 1](https://www.instagram.com/p/DfN8DSGz9BD/), [IG 2](https://www.instagram.com/p/DfWlJp8Pya0/))
 - **[david.li](https://david.li)** — portfolio of interactive WebGL/creative coding experiments (Blob Opera, Elastic Man, Fluid Paint)
