@@ -1416,6 +1416,16 @@ Quick navigation to every category and its sub-sections:
 6. **Diagonal clip reveal** — Diagonal clip effect with a blur on the title as the new page comes in.
 7. **Logo cover** — A cover comes up from the bottom with a logo animation, revealing the new page underneath.
 
+#### 5 Scroll Animations Your AI Won't Come Up With on Its Own
+
+> Source: [Threads `@detailsdotso`](https://www.threads.com/@detailsdotso/post/DhmkJSjDLSl) ([details.so](https://details.so)) — _Examples shown: [loopsii.com](https://loopsii.com), [trustly.com](https://trustly.com), [safds.com](https://safds.com), [wearetheromans.com](https://wearetheromans.com)._
+
+1. **Curved card track**
+2. **Scroll-associated reveal**
+3. **Expanding media**
+4. **Pinned scroll**
+5. **Parallax-like scrolling**
+
 #### 15 Ways to Make Your Launch Look Expensive
 
 > Source: [`@wevimotion`](https://www.instagram.com/wevimotion/)
@@ -1627,6 +1637,8 @@ Ambitious prompt patterns to push coding agents further:
 
 ### Fun, Creative Coding & Games
 
+- **[caen.games](https://caen.games)** — CAEN Games: 70+ free browser games (action, simulation, puzzle, streamer-friendly, and 3D makers) by Tokyo indie studio CAEN Inc. (Shogo Omori); no download or account required
+- **[caen.games/id/kanpeki-teiso](https://caen.games/id/kanpeki-teiso)** — Kanpeki Teiso (Ultimate Cornerstone): free 3D physics browser game where you hammer a tilted cornerstone level in 10 seconds to build the tallest skyscraper possible
 - **[uphill.id](https://uphill.id)** — Uphill: Simulator Naik Gunung: free browser mountain-climbing survival game by Lawustudio (Indonesia mountains from Andong to Semeru plus Mt. Fuji, multiplayer with voice chat) ([Kamus Game](https://kamusgame.id/game/uphill-simulator-naik-gunung), [Threads `@doewls`](https://www.threads.com/@doewls/post/Dhk5prEEtgE))
 - **[rave34.com](https://rave34.com)** — Rave34: free browser car drift game with 5 BMWs on snowy forest roads (detailed interiors, manual shifting, headlights, wipers, racing wheel support) ([IG `@bu_forza`](https://www.instagram.com/bu_forza/))
 - **[imperatoranton.itch.io/minus-34](https://imperatoranton.itch.io/minus-34)** — −34° Endless Rally: browser rally game asking how far you can get in an endless rally
