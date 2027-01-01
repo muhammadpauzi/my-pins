@@ -653,6 +653,7 @@ Quick navigation to every category and its sub-sections:
 - **[ui.aceternity.com](https://ui.aceternity.com)** — Aceternity UI is a React component library with 200+ copy-paste components, blocks, and landing page templates built with Tailwind CSS and...
 - **[ui.shadcn.com](https://ui.shadcn.com)** — Composable, accessible components with thoughtful defaults.
 - **[nextui.org](https://nextui.org)** — Open-source components for React and React Native, premium templates, and agents that work inside your product.
+- **[ui.master.co](https://ui.master.co/)** — Master UI: open-source, HTML-first UI component library built on Master CSS with framework-agnostic markup (HTML, React, Vue, Svelte), standalone CSS option, and JSON component contracts for developers & AI agents
 - **[mui.com](https://mui.com)** — MUI provides a simple, customizable, and accessible library of React components.
 - **[headlessui.com](https://headlessui.com)** — Completely unstyled, fully accessible UI components, designed to integrate beautifully with Tailwind CSS.
 - **[mantine.dev](https://mantine.dev)** — A fully featured React components library with 120+ customizable components, hooks, and utilities. Build accessible web applications faster.
