@@ -230,6 +230,13 @@ Quick navigation to every category and its sub-sections:
 
 ### General Resource Collections
 
+- **[creativemarket.com/graphics-illustrations](https://creativemarket.com/graphics-illustrations)** — Underrated marketplace for premium graphics, illustrations, fonts, templates, and mockups from independent creators.
+- **[etsy.com](https://www.etsy.com/)** — Marketplace with many independent designers selling digital assets: illustrations, clipart, templates, fonts, and SVG bundles.
+- **[themeforest.net](https://themeforest.net/)** — Envato marketplace for premium website templates, WordPress themes, HTML/React/Vue templates, and UI kits.
+- **[monsterone.com](https://www.monsterone.com/)** — MonsterONE (TemplateMonster): all-in-one subscription for website templates, themes, graphics, UI kits, fonts, and more.
+- **[templatemonster.com](https://www.templatemonster.com/)** — Marketplace for website templates, WordPress/Shopify themes, UI kits, logos, and graphics.
+- **[elements.envato.com](https://elements.envato.com/)** — Envato Elements: unlimited-download subscription for templates, graphics, fonts, stock photos, video, and audio.
+- **[creativefabrica.com](https://www.creativefabrica.com/)** — Marketplace for fonts, graphics, SVGs, illustrations, and crafting/design assets.
 - **[govisually.com](https://govisually.com/blog/free-design-resources/)** — Free design resources save UI/UX designers time and money.
 - **[unblast.com](https://unblast.com/)** — Find a mockup to present your interface or layout design instantly.
 - **[madewithlaravel.com](https://madewithlaravel.com)** — A collection of web projects made with Laravel – Websites, Components, Frameworks, Apps and more!
@@ -646,6 +653,7 @@ Quick navigation to every category and its sub-sections:
 
 ### UI Component Libraries
 
+- **[ui.master.co](https://ui.master.co/)** — Master UI: open-source, HTML-first UI component library built on Master CSS with framework-agnostic markup (HTML, React, Vue, Svelte), standalone CSS option, and JSON component contracts for developers & AI agents
 - **[templates.marksteyn.dev/components](https://templates.marksteyn.dev/components)** — interactive React components for websites and dashboards (inputs, menus, tables, and more) with free code examples
 - **[react-spectrum.adobe.com/react-aria](https://react-spectrum.adobe.com/react-aria)**
 - **[atlassian.design](https://atlassian.design/components/select/examples)** — Select allows users to make a single selection or multiple selections from a list of options.
@@ -653,7 +661,6 @@ Quick navigation to every category and its sub-sections:
 - **[ui.aceternity.com](https://ui.aceternity.com)** — Aceternity UI is a React component library with 200+ copy-paste components, blocks, and landing page templates built with Tailwind CSS and...
 - **[ui.shadcn.com](https://ui.shadcn.com)** — Composable, accessible components with thoughtful defaults.
 - **[nextui.org](https://nextui.org)** — Open-source components for React and React Native, premium templates, and agents that work inside your product.
-- **[ui.master.co](https://ui.master.co/)** — Master UI: open-source, HTML-first UI component library built on Master CSS with framework-agnostic markup (HTML, React, Vue, Svelte), standalone CSS option, and JSON component contracts for developers & AI agents
 - **[mui.com](https://mui.com)** — MUI provides a simple, customizable, and accessible library of React components.
 - **[headlessui.com](https://headlessui.com)** — Completely unstyled, fully accessible UI components, designed to integrate beautifully with Tailwind CSS.
 - **[mantine.dev](https://mantine.dev)** — A fully featured React components library with 120+ customizable components, hooks, and utilities. Build accessible web applications faster.
