@@ -156,6 +156,11 @@ Quick navigation to every category and its sub-sections:
 
 ### UI Design Resources
 
+- **[primer.style](https://primer.style)** — GitHub's product & brand design system ([Threads `@toooldeck`](https://www.threads.com/@toooldeck/post/DhrnM-SE6wq))
+- **[fluent2.microsoft.design](https://fluent2.microsoft.design)** — Microsoft's cross-platform UI design system ([Threads `@toooldeck`](https://www.threads.com/@toooldeck/post/DhrnM-SE6wq))
+- **[m3.material.io](https://m3.material.io)** — Google's open-source Material Design 3 ([Threads `@toooldeck`](https://www.threads.com/@toooldeck/post/DhrnM-SE6wq))
+- **[developer.apple.com/design](https://developer.apple.com/design/)** — Official Apple UI kits & templates ([Threads `@toooldeck`](https://www.threads.com/@toooldeck/post/DhrnM-SE6wq))
+- **[shopify.dev/docs/api/app-home](https://shopify.dev/docs/api/app-home)** — Shopify's unified web component framework (Polaris) ([Threads `@toooldeck`](https://www.threads.com/@toooldeck/post/DhrnM-SE6wq))
 - **[uidesigndaily.com](https://uidesigndaily.com)** — A large database of 100% free UI components and design source files available in formats popular in the industry.
 - **[storyset.com/people](https://storyset.com/people)** — Download People illustrations for free to make outstanding designs!
 - **[codedesign.dev](https://codedesign.dev)** — design with resource files
