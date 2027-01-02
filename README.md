@@ -658,6 +658,7 @@ Quick navigation to every category and its sub-sections:
 
 ### UI Component Libraries
 
+- **[uistacks.dev](https://uistacks.dev/)** — UI Stacks: animated React + Tailwind CSS components, blocks, and templates optimized for AI coding agents (with ready-to-use prompts, live demos, props tables, and accessibility notes)
 - **[ui.master.co](https://ui.master.co/)** — Master UI: open-source, HTML-first UI component library built on Master CSS with framework-agnostic markup (HTML, React, Vue, Svelte), standalone CSS option, and JSON component contracts for developers & AI agents
 - **[templates.marksteyn.dev/components](https://templates.marksteyn.dev/components)** — interactive React components for websites and dashboards (inputs, menus, tables, and more) with free code examples
 - **[react-spectrum.adobe.com/react-aria](https://react-spectrum.adobe.com/react-aria)**
